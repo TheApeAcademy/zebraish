@@ -26,7 +26,7 @@ domain with no link to it anywhere in this app.
 - Next.js 16 (App Router, Turbopack, Server Actions)
 - Supabase (Postgres + Auth). Project: `zebraish` (`rxyqoaucuwdgpbzgfjqp`), region `eu-west-1`.
 - Two route groups. `app/(portal)` holds the app surfaces and loads Tailwind CSS v4.
-  `app/(zebraish)` holds the design pages ported from the Claude Design handoff: each
+  `app/(zebraish)` holds the design pages ported from the design handoff: each
   prototype is a client component in `components/zebraish` (its logic class plus its
   markup, run by the small runtime in `lib/dc.tsx`), with no Tailwind so the designs
   stay pixel-exact. Shared scripts (sound + wet hide, stripe shader, 3D engine, ribbon)

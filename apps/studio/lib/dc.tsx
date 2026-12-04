@@ -1,6 +1,6 @@
 "use client";
 
-// Minimal runtime for the Zebraish pages ported from Claude Design prototypes.
+// Minimal runtime for the Zebraish pages ported from design prototypes.
 // Each prototype is a logic class (state + renderVals) plus a template; this
 // mirrors the prototype runtime's semantics so the ported pages render and
 // behave exactly as designed.

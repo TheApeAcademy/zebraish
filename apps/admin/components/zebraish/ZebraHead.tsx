@@ -2,7 +2,7 @@
 // @ts-nocheck
 "use client";
 // Zebra Head: the studio's 3D logo (apps/studio/components/zebraish/ZebraHead.tsx),
-// ported from the Claude Design handoff (Zebra Head.dc.html).
+// ported from the design handoff (Zebra Head.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

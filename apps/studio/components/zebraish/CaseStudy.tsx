@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// Case Study: ported from the Claude Design handoff (Case Study.dc.html).
+// Case Study: ported from the design handoff (Case Study.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { getZbLang, setSiteLang } from "@/lib/zebraish/i18n";

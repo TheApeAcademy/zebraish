@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// Ecosystem: ported from the Claude Design handoff (Ecosystem.dc.html).
+// Ecosystem: ported from the design handoff (Ecosystem.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

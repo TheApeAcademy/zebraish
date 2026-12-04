@@ -1,5 +1,5 @@
 /* eslint-disable */
-// Ported from the Claude Design handoff (stripes.js). Browser-only side-effect script.
+// Ported from the design handoff (stripes.js). Browser-only side-effect script.
 import { perf, liteWanted, goLite } from './perf.js';
 if (typeof window !== "undefined") {
 /* Zebraish procedural stripe field. One WebGL fragment shader, three modes:

@@ -2,7 +2,7 @@
 // @ts-nocheck
 "use client";
 // Stripe Field: the studio's living zebra hide (apps/studio/components/zebraish/StripeField.tsx),
-// ported from the Claude Design handoff (Stripe Field.dc.html).
+// ported from the design handoff (Stripe Field.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// Glass Numbers: ported from the Claude Design handoff (Glass Numbers.dc.html).
+// Glass Numbers: ported from the design handoff (Glass Numbers.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

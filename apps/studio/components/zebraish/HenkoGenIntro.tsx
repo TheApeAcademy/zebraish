@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// HenkoGen Intro: ported from the Claude Design handoff (HenkoGen Intro.dc.html).
+// HenkoGen Intro: ported from the design handoff (HenkoGen Intro.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

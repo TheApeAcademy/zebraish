@@ -1,5 +1,5 @@
 /* eslint-disable */
-// Ported from the Claude Design handoff (projects.js). Imported by the case study page (server) and the Experience/Case Study (client).
+// Ported from the design handoff (projects.js). Imported by the case study page (server) and the Experience/Case Study (client).
 // Shared project data for Case Study + Experience. Results stay factual: no invented metrics.
 export const ZB_PROJECTS = [
   { id: 'malaak', name: 'MALAAK', cat: 'Modest Fashion', year: '2026', img: '/zb/assets/a3eb67a33eb96ed907adcdd7619cb9d5.jpg', url: 'https://malaak-abaya.vercel.app/',

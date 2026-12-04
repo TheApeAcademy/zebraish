@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// Stripe Field: ported from the Claude Design handoff (Stripe Field.dc.html).
+// Stripe Field: ported from the design handoff (Stripe Field.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import React from "react";
 import { DCLogic, dcComponent, each, I, css, hostPositionStyle } from "@/lib/dc";

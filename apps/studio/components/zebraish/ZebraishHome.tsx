@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* eslint-disable */
 "use client";
-// Zebraish Home: ported from the Claude Design handoff (Zebraish Home.dc.html).
+// Zebraish Home: ported from the design handoff (Zebraish Home.dc.html).
 // Logic is the prototype's own class; the template below mirrors its markup 1:1.
 import { contactLinks } from "@zebraish/lib/contact";
 import React from "react";

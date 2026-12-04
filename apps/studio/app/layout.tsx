@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang={lang} data-theme={theme} className={`h-full ${inter.variable}`}>
       {/* Styling is per route group: (portal) loads Tailwind via its own layout,
-          (zebraish) renders the Claude Design pages with their own inline styles
+          (zebraish) renders the design pages with their own inline styles
           and must not get Tailwind's preflight reset. */}
       <body className="min-h-full flex flex-col">
         <LanguageProvider initialLang={lang}>

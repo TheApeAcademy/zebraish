@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 // The Zebraish design pages (Experience, Home, World, Start, Case Study) are
-// ported from the Claude Design handoff and carry their own inline styles. No
+// ported from the design handoff and carry their own inline styles. No
 // Tailwind here: its preflight reset would shift the designs.
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ??

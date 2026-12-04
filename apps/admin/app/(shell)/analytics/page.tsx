@@ -4,7 +4,7 @@ import { getCurrentRevenueGoals, getTopServices, getActivityHeatmap, getFunnelSu
 import { SetGoalForm } from "@/components/SetGoalForm";
 import { CountUp } from "@/components/CountUp";
 
-// Analytics, redesigned from the Claude Design handoff (Analytics.dc.html,
+// Analytics, redesigned from the design handoff (Analytics.dc.html,
 // glass variant) and wired to the live reporting RPCs.
 
 const tint = (pct: number) => `color-mix(in srgb, var(--fg) ${pct}%, transparent)`;

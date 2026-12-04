@@ -1,5 +1,5 @@
 /* eslint-disable */
-// Ported from the Claude Design handoff (zb-ambient.js). Browser-only side-effect script.
+// Ported from the design handoff (zb-ambient.js). Browser-only side-effect script.
 if (typeof window !== "undefined") {
 /* Zebraish ambient layer, shared by the inner pages.
    1. Wet hide: a WebGL zebra hide with a glossy, wet sheen, cursor ripples and drifting mist, behind the page.

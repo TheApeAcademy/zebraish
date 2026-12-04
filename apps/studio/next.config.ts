@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-// The Zebraish design pages (app/(zebraish), ported from the Claude Design
+// The Zebraish design pages (app/(zebraish), ported from the design
 // handoff) render with inline styles, so `style-src` keeps 'unsafe-inline'.
 //
 // `script-src` also needs 'unsafe-inline': without it, Next.js's own
