@@ -1,58 +1,88 @@
 "use client";
 
 import { useState } from "react";
-import { PayButton } from "./PayButton";
-import { BankTransferPanel } from "./BankTransferPanel";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
-import type { DictKey } from "@/lib/i18n/dictionary";
 
-type Method = "card" | "bank_transfer";
+// Payments are by direct bank transfer only, in Naira (NGN).
+// A domiciliary (USD/EUR/GBP) account will be added here when it is open.
+const NGN_ACCOUNT = {
+  bank: "Sterling Bank",
+  accountNumber: "0143464300",
+  accountName: "Joshua Olusanu",
+  currency: "NGN",
+};
 
-// "bank" (Flutterwave's automated "Pay With Bank" for UK/EU) is built in
-// lib/actions/pay.ts (initiatePayment's method="bank" branch, using
-// payment_options=banktransfer on Standard Checkout) but pulled from
-// checkout — a live test still landed on the plain card-entry screen
-// instead of a bank flow. That's the second distinct integration attempt
-// to fail (the first used the Charge API directly and errored outright);
-// two different technical paths both not working points to this not
-// actually being enabled on the Flutterwave merchant account for EUR yet,
-// regardless of what the dashboard toggle shows. Needs Flutterwave support
-// to confirm enablement before trying a third approach. PayButton's
-// method="bank" prop stays in place for whenever that's confirmed.
-const METHODS: { id: Method; icon: string; labelKey: DictKey; helperKey: DictKey }[] = [
-  { id: "card", icon: "💳", labelKey: "pay.method.card", helperKey: "pay.method.cardHelper" },
-  { id: "bank_transfer", icon: "🏦", labelKey: "pay.method.bankTransfer", helperKey: "pay.method.bankTransferHelper" },
-];
+function Row({ label, value, emphasize }: { label: string; value: string; emphasize?: boolean }) {
+  return (
+    <div className="flex items-center justify-between gap-3">
+      <dt className="text-fg-muted">{label}</dt>
+      <dd className={`tabular-nums text-right ${emphasize ? "font-semibold text-accent" : "text-fg"}`}>{value}</dd>
+    </div>
+  );
+}
 
-export function PaymentMethodSelector({ accessToken }: { accessToken: string }) {
-  const [method, setMethod] = useState<Method | null>(null);
+function CopyButton({
+  value,
+  copied,
+  onCopy,
+  label,
+  doneLabel,
+}: {
+  value: string;
+  copied: string | null;
+  onCopy: (value: string) => void;
+  label: string;
+  doneLabel: string;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={() => onCopy(value)}
+      className="rounded-md border border-border px-2 py-0.5 text-xs text-fg-muted transition hover:bg-bg-card hover:text-fg"
+    >
+      {copied === value ? doneLabel : label}
+    </button>
+  );
+}
+
+export function PaymentMethodSelector({ projectCode }: { projectCode: string }) {
   const { t } = useLanguage();
+  const [copied, setCopied] = useState<string | null>(null);
 
-  if (method === "card") {
-    return <PayButton accessToken={accessToken} label={`${t("pay.method.card")} →`} />;
-  }
-  if (method === "bank_transfer") {
-    return <BankTransferPanel accessToken={accessToken} onBack={() => setMethod(null)} />;
+  async function copy(value: string) {
+    try {
+      await navigator.clipboard.writeText(value);
+      setCopied(value);
+      setTimeout(() => setCopied(null), 1500);
+    } catch {
+      // clipboard unavailable: the value is still visible as text
+    }
   }
 
   return (
-    <div className="flex flex-col gap-2.5">
-      {METHODS.map((m) => (
-        <button
-          key={m.id}
-          type="button"
-          onClick={() => setMethod(m.id)}
-          className="flex items-center gap-3 rounded-lg border border-border bg-bg-raised px-4 py-3 text-left transition hover:border-accent"
-        >
-          <span className="text-xl" aria-hidden>
-            {m.icon}
-          </span>
-          <span>
-            <span className="block font-medium text-fg">{t(m.labelKey)}</span>
-            <span className="block text-xs text-fg-muted">{t(m.helperKey)}</span>
-          </span>
-        </button>
-      ))}
+    <div className="rounded-lg border border-border bg-bg-raised p-4 text-left text-sm">
+      <p className="mb-1 font-medium">{t("pay.bank.instructionsTitle")}</p>
+      <p className="mb-3 text-xs text-fg-muted">{t("pay.bank.ngnOnly")}</p>
+      <dl className="flex flex-col gap-2">
+        <Row label={t("pay.bank.bank")} value={NGN_ACCOUNT.bank} />
+        <div className="flex items-center justify-between gap-3">
+          <dt className="text-fg-muted">{t("pay.bank.accountNumber")}</dt>
+          <dd className="flex items-center gap-2">
+            <span className="tabular-nums text-fg">{NGN_ACCOUNT.accountNumber}</span>
+            <CopyButton value={NGN_ACCOUNT.accountNumber} copied={copied} onCopy={copy} label={t("config.done.copy")} doneLabel={t("config.done.copied")} />
+          </dd>
+        </div>
+        <Row label={t("pay.bank.beneficiary")} value={NGN_ACCOUNT.accountName} />
+        <Row label={t("pay.bank.currency")} value={NGN_ACCOUNT.currency} />
+        <div className="flex items-center justify-between gap-3">
+          <dt className="text-fg-muted">{t("pay.bank.reference")}</dt>
+          <dd className="flex items-center gap-2">
+            <span className="tabular-nums font-semibold text-accent">{projectCode}</span>
+            <CopyButton value={projectCode} copied={copied} onCopy={copy} label={t("config.done.copy")} doneLabel={t("config.done.copied")} />
+          </dd>
+        </div>
+      </dl>
+      <p className="mt-4 text-xs text-fg-muted">{t("pay.bank.footnote")}</p>
     </div>
   );
 }

@@ -59,7 +59,7 @@ export default async function PayPage({
             This is your initial estimate. We&apos;re reviewing your brief and will text you the final price, then you can pay here.
           </p>
         ) : (
-          <PaymentMethodSelector accessToken={token!} />
+          <PaymentMethodSelector projectCode={project.project_code} />
         )}
       </div>
     </div>

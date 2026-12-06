@@ -127,8 +127,8 @@ export default async function CookiesPage() {
               <h2 className="mb-2 text-sm font-medium text-fg">{es ? "Servicios de terceros" : "Third-party services"}</h2>
               <p>
                 {es
-                  ? "Para mostrar la web, tu navegador descarga tipografías de Google Fonts e imágenes de Unsplash, y los casos de estudio incrustan las webs de nuestros proyectos. Estos servicios reciben tu dirección IP para poder servir los archivos. Si pagas online, lo haces en Flutterwave, que aplica su propia política de cookies."
-                  : "To show the site, your browser downloads fonts from Google Fonts and images from Unsplash, and the case studies embed the websites of our projects. These services receive your IP address in order to serve the files. If you pay online, you do so on Flutterwave, which applies its own cookie policy."}
+                  ? "Para mostrar la web, tu navegador descarga tipografías de Google Fonts e imágenes de Unsplash, y los casos de estudio incrustan las webs de nuestros proyectos. Estos servicios reciben tu dirección IP para poder servir los archivos."
+                  : "To show the site, your browser downloads fonts from Google Fonts and images from Unsplash, and the case studies embed the websites of our projects. These services receive your IP address in order to serve the files."}
               </p>
             </section>
 

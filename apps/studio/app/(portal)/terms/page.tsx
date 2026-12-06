@@ -48,8 +48,8 @@ const SECTIONS_EN: { heading: string; body: React.ReactNode }[] = [
     heading: "3. Payment",
     body: (
       <p>
-        Payments are processed through Flutterwave. By paying an invoice you agree to Flutterwave&apos;s own terms
-        for the transaction in addition to these terms. Prices are quoted in the currency shown at checkout. Work
+        Payments are made by direct bank transfer. Bank details and your payment reference are shown on your
+        payment page. Prices are quoted in the currency shown at checkout. Work
         on a project begins once payment (or the agreed deposit) is confirmed as received. We don&apos;t start
         building on the strength of a promise to pay.
       </p>
@@ -150,8 +150,8 @@ const SECTIONS_ES: { heading: string; body: React.ReactNode }[] = [
     heading: "3. Pago",
     body: (
       <p>
-        Los pagos se procesan a través de Flutterwave. Al pagar una factura, aceptas los propios términos de
-        Flutterwave para la transacción, además de estos términos. Los precios se presupuestan en la moneda que se
+        Los pagos se realizan por transferencia bancaria directa. Los datos bancarios y tu referencia de pago
+        aparecen en tu página de pago. Los precios se presupuestan en la moneda que se
         muestra al pagar. El trabajo en un proyecto comienza una vez que el pago (o la señal acordada) se
         confirma como recibido. No empezamos a construir basándonos en una promesa de pago.
       </p>

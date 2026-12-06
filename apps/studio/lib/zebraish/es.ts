@@ -82,7 +82,7 @@ const PAGES: Record<string, string> = {
   "Motion & 3D": "Movimiento y 3D",
   "three.js · WebGL · Scroll Storytelling": "three.js · WebGL · Narrativa con scroll",
   "E-commerce": "E-commerce",
-  "Stores · Flutterwave · WhatsApp Orders": "Tiendas · Flutterwave · Pedidos por WhatsApp",
+  "Stores · Payments · WhatsApp Orders": "Tiendas · Pagos · Pedidos por WhatsApp",
   "Workflows · Integrations · CRM": "Flujos de trabajo · Integraciones · CRM",
   "Security": "Seguridad",
   "Auth · Row-Level Security · Audit Logs": "Autenticación · Seguridad a nivel de fila · Registros de auditoría",

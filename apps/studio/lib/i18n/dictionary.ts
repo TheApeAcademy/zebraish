@@ -71,7 +71,7 @@ const en = {
   "pay.card.emailPlaceholder": "you@example.com",
   "pay.card.redirecting": "Redirecting to payment…",
 
-  // Pay with Bank (Flutterwave, automated)
+  // Pay with Bank (automated)
   "pay.bankCharge.needsEmail": "Bank payment needs an email for your receipt.",
   "pay.bankCharge.redirecting": "Redirecting to your bank…",
 
@@ -85,7 +85,11 @@ const en = {
   "pay.bank.amount": "Amount",
   "pay.bank.reference": "Reference",
   "pay.bank.footnote":
-    "Include the reference above in your transfer so we can match it. We'll confirm and update your project once we see it arrive. This can take longer for international transfers.",
+    "Use the reference above as your transfer narration, then send your proof of payment on WhatsApp. We'll confirm and update your project once the transfer arrives.",
+  "pay.bank.ngnOnly": "We accept bank transfers in Naira (NGN) for now. If your quote is in another currency, message us on WhatsApp for the NGN amount.",
+  "pay.bank.bank": "Bank",
+  "pay.bank.accountNumber": "Account number",
+  "pay.bank.currency": "Currency",
 
   // Pay page
   "pay.page.alreadyPaid": "This project has already been paid. Thank you.",
@@ -273,7 +277,7 @@ const es: Record<keyof typeof en, string> = {
   "pay.card.emailPlaceholder": "tucorreo@ejemplo.com",
   "pay.card.redirecting": "Redirigiendo al pago…",
 
-  // Pay with Bank (Flutterwave, automated)
+  // Pay with Bank (automated)
   "pay.bankCharge.needsEmail": "El pago con banco necesita un correo electrónico para tu recibo.",
   "pay.bankCharge.redirecting": "Redirigiendo a tu banco…",
 
@@ -287,7 +291,11 @@ const es: Record<keyof typeof en, string> = {
   "pay.bank.amount": "Importe",
   "pay.bank.reference": "Referencia",
   "pay.bank.footnote":
-    "Incluye la referencia anterior en tu transferencia para que podamos identificarla. Confirmaremos y actualizaremos tu proyecto en cuanto la recibamos. Las transferencias internacionales pueden tardar más.",
+    "Usa la referencia anterior como concepto de la transferencia y envíanos el justificante de pago por WhatsApp. Confirmaremos y actualizaremos tu proyecto en cuanto la recibamos.",
+  "pay.bank.ngnOnly": "Por ahora aceptamos transferencias en nairas (NGN). Si tu presupuesto está en otra moneda, escríbenos por WhatsApp y te indicamos el importe en NGN.",
+  "pay.bank.bank": "Banco",
+  "pay.bank.accountNumber": "Número de cuenta",
+  "pay.bank.currency": "Moneda",
 
   // Pay page
   "pay.page.alreadyPaid": "Este proyecto ya ha sido pagado. Gracias.",
