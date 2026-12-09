@@ -156,7 +156,7 @@ class Component extends DCLogic {
       heroVignette: stripes === 'current' ? 'var(--bg)' : 'rgba(var(--bg-rgb),.4)',
       navLinksDisplay: (this.state.vw && this.state.vw < 1160) || this.state.navCompact ? 'none' : 'flex', navCompact: !!this.state.navCompact,
       menuOpen: this.state.menu, toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }),
-      navLinks: [['#build', 'Build'], ['#work', 'Work'], ['#process', 'Process'], ['#ecosystem', 'Ecosystem'], ['#collaborate', 'Collaborate'], ['#partner', 'Partner']].map(([href, label]) => ({ href, label })),
+      navLinks: [['#work', 'Work'], ['#build', 'Build'], ['#process', 'Process'], ['#ecosystem', 'Ecosystem'], ['#collaborate', 'Collaborate'], ['#partner', 'Partner']].map(([href, label]) => ({ href, label })),
       toggleTheme: () => this.setState({ themeOverride: theme === 'light' ? 'dark' : 'light' }, () => this.drawRadar && setTimeout(() => this.drawRadar(1), 50)),
       dropOpen: this.state.drop, toggleDrop: () => this.setState(s => ({ drop: !s.drop })),
       dropItems: contactLinks(),
@@ -430,6 +430,34 @@ function template(v) {
         </div>
         {" "}
         {" "}
+        <section id="work" style={{"padding":"80px 48px","background":"rgba(var(--bg-rgb),var(--sec-a))"}}>
+          {" "}
+          <div data-hr="1" style={{"fontSize":"10px","fontWeight":"600","letterSpacing":".28em","textTransform":"uppercase","color":"var(--text-faint)","display":"flex","alignItems":"center","gap":"14px","marginBottom":"20px"}}>
+            <span style={{"width":"28px","height":"1px","background":"var(--glass-bb)"}} />
+            {"01 · Selected Work"}
+          </div>
+          {" "}
+          <h2 data-hr="1" style={{"fontSize":"clamp(44px,6vw,88px)","fontWeight":"900","lineHeight":".94","letterSpacing":"-.03em","margin":"0 0 18px"}}>{"REAL WORK. REAL PROOF."}</h2>
+          {" "}
+          <p data-hr="1" style={{"fontSize":"17px","lineHeight":"1.7","color":"var(--text-muted)","maxWidth":"500px","margin":"0"}}>
+            {"Fifteen live sites, fifteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on."}
+          </p>
+          {" "}
+          <SiteCarousel />
+          {" "}
+          <p data-hr="1" style={{"margin":"20px 0 0","fontSize":"12px","color":"var(--text-faint)","letterSpacing":".02em","maxWidth":"560px"}}>
+            {"These projects were built by the founder, some before Zebraish Studio existed as a name. They're shown here as honest proof of capability, not as claimed Zebraish Studio client work."}
+          </p>
+          {" "}
+          <div data-hr="1" style={{"marginTop":"40px","display":"flex","justifyContent":"center"}}>
+            <a href="#work" style={{"color":"var(--text-muted)","border":"1px solid var(--glass-b)","padding":"15px 44px","fontSize":"12px","fontWeight":"600","letterSpacing":".14em","textTransform":"uppercase","borderRadius":"100px","textDecoration":"none","display":"inline-flex","alignItems":"center","gap":"10px"}} className="zbzh-4">
+              {"View All Work "}
+              <span>{"→"}</span>
+            </a>
+          </div>
+          {" "}
+        </section>
+        {" "}
         <section data-stmt="1" style={{"minHeight":"78vh","display":"flex","alignItems":"center","justifyContent":"center","background":"rgba(var(--surface-rgb),calc(var(--sec-a) - .03))","padding":"100px 48px","overflow":"hidden","position":"relative"}}>
           {" "}
           <div style={{"position":"absolute","inset":"0","background":"radial-gradient(ellipse 70% 60% at 50% 50%,rgba(var(--tint-rgb),.05) 0%,transparent 70%)"}} />
@@ -479,7 +507,7 @@ function template(v) {
           {" "}
           <div data-hr="1" style={{"fontSize":"10px","fontWeight":"600","letterSpacing":".28em","textTransform":"uppercase","color":"var(--text-faint)","display":"flex","alignItems":"center","gap":"14px","marginBottom":"20px"}}>
             <span style={{"width":"28px","height":"1px","background":"var(--glass-bb)"}} />
-            {"01 · What We Build"}
+            {"02 · What We Build"}
           </div>
           {" "}
           <h2 data-hr="1" style={{"fontSize":"clamp(44px,6vw,88px)","fontWeight":"900","lineHeight":".94","letterSpacing":"-.03em","margin":"0 0 18px"}}>{"IDEAS BECOME INFRASTRUCTURE"}</h2>
@@ -580,34 +608,6 @@ function template(v) {
         {" "}
         <BuiltBy variant="b" />
         {" "}
-        {" "}
-        <section id="work" style={{"padding":"80px 48px","background":"rgba(var(--bg-rgb),var(--sec-a))"}}>
-          {" "}
-          <div data-hr="1" style={{"fontSize":"10px","fontWeight":"600","letterSpacing":".28em","textTransform":"uppercase","color":"var(--text-faint)","display":"flex","alignItems":"center","gap":"14px","marginBottom":"20px"}}>
-            <span style={{"width":"28px","height":"1px","background":"var(--glass-bb)"}} />
-            {"02 · Selected Work"}
-          </div>
-          {" "}
-          <h2 data-hr="1" style={{"fontSize":"clamp(44px,6vw,88px)","fontWeight":"900","lineHeight":".94","letterSpacing":"-.03em","margin":"0 0 18px"}}>{"REAL WORK. REAL PROOF."}</h2>
-          {" "}
-          <p data-hr="1" style={{"fontSize":"17px","lineHeight":"1.7","color":"var(--text-muted)","maxWidth":"500px","margin":"0"}}>
-            {"Fourteen live sites, fourteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on."}
-          </p>
-          {" "}
-          <SiteCarousel />
-          {" "}
-          <p data-hr="1" style={{"margin":"20px 0 0","fontSize":"12px","color":"var(--text-faint)","letterSpacing":".02em","maxWidth":"560px"}}>
-            {"These projects were built by the founder, some before Zebraish Studio existed as a name. They're shown here as honest proof of capability, not as claimed Zebraish Studio client work."}
-          </p>
-          {" "}
-          <div data-hr="1" style={{"marginTop":"40px","display":"flex","justifyContent":"center"}}>
-            <a href="#work" style={{"color":"var(--text-muted)","border":"1px solid var(--glass-b)","padding":"15px 44px","fontSize":"12px","fontWeight":"600","letterSpacing":".14em","textTransform":"uppercase","borderRadius":"100px","textDecoration":"none","display":"inline-flex","alignItems":"center","gap":"10px"}} className="zbzh-4">
-              {"View All Work "}
-              <span>{"→"}</span>
-            </a>
-          </div>
-          {" "}
-        </section>
         {" "}
         {" "}
         <section id="process" style={{"padding":"80px 48px","background":"rgba(var(--bg-rgb),var(--sec-a))","overflow":"hidden"}}>

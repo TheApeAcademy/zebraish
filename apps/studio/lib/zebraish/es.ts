@@ -69,7 +69,7 @@ const PAGES: Record<string, string> = {
   "NEITHER ARE WE.": "NOSOTROS TAMPOCO.",
 
   // Home: what we build
-  "01 · What We Build": "01 · Qué construimos",
+  "02 · What We Build": "02 · Qué construimos",
   "IDEAS BECOME INFRASTRUCTURE": "LAS IDEAS SE CONVIERTEN EN INFRAESTRUCTURA",
   "Website or full software system, Zebraish Studio figures out what your idea actually needs to become real.":
     "Ya sea una web o un sistema de software completo, Zebraish Studio descubre lo que tu idea necesita de verdad para hacerse realidad.",
@@ -98,10 +98,10 @@ const PAGES: Record<string, string> = {
   "Launch Strategy · The Board (Coming)": "Estrategia de lanzamiento · The Board (próximamente)",
 
   // Home: work
-  "02 · Selected Work": "02 · Trabajos seleccionados",
+  "01 · Selected Work": "01 · Trabajos seleccionados",
   "REAL WORK. REAL PROOF.": "TRABAJO REAL. PRUEBAS REALES.",
-  "Fourteen live sites, fourteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
-    "Catorce webs en vivo, catorce mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
+  "Fifteen live sites, fifteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
+    "Quince webs en vivo, quince mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
   "These projects were built by the founder, some before Zebraish Studio existed as a name. They're shown here as honest proof of capability, not as claimed Zebraish Studio client work.":
     "Estos proyectos los creó el fundador, algunos antes de que Zebraish Studio existiera como nombre. Se muestran como prueba honesta de capacidad, no como trabajos de clientes de Zebraish Studio.",
   "View All Work": "Ver todos los trabajos",
