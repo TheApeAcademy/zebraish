@@ -26,6 +26,8 @@ export type Site = {
 };
 
 export const SITES: Site[] = [
+  { name: "CHAMPZZ", tagline: "One World for Your Kids' Team", category: "Children’s Ministry", host: "champzz.vercel.app", shot: "/zb/assets/sites/champzz.webp", cta: "Start a club", accent: "#2f5bff", device: "laptop",
+    blurb: "One world for a whole kids' team. Clubhouse, crew and safety tools for children's ministries, kids' clubs and schools." },
   { name: "MALAAK", tagline: "Modest Luxury Abayas", category: "Modest Fashion", host: "malaak-abaya.vercel.app", shot: "/zb/assets/sites/malaak.webp", cta: "Shop now", accent: "#b08d57", device: "imac",
     blurb: "Minimal editorial fashion site with a hover-reveal product grid and WhatsApp ordering, built for Snapchat-native buyers." },
   { name: "DOBERMAN", tagline: "Bold Brand Experience", category: "Brand", host: "doberman-kappa.vercel.app", shot: "/zb/assets/b78ad4f230a4015d24a420fce2a7d53b.jpg", cta: "Enter", accent: "#c8102e", device: "iphone",

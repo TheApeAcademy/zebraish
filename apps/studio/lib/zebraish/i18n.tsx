@@ -13,7 +13,7 @@ import { cloneElement, isValidElement, useSyncExternalStore } from "react";
 import { ES, ES_PATTERNS } from "./es";
 import type { Lang } from "@/lib/i18n/dictionary";
 
-let current: Lang = "es";
+let current: Lang = "en";
 let setter: ((l: Lang) => void) | null = null;
 const subs = new Set<() => void>();
 

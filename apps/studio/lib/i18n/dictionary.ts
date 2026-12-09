@@ -1,7 +1,7 @@
 export type Lang = "es" | "en";
 
 export const LANG_COOKIE = "zb_lang";
-export const DEFAULT_LANG: Lang = "es";
+export const DEFAULT_LANG: Lang = "en";
 
 // Flat key/value dictionaries. Values may contain {placeholder} tokens filled
 // in by t() at call sites. Keep `en` and `es` key sets identical — a missing

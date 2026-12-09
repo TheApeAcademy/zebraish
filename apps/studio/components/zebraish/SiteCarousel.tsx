@@ -362,12 +362,12 @@ export default function SiteCarousel() {
 }
 
 const CSS = `
-.zbc{--sw:clamp(300px,50vw,800px);--sh:min(calc(var(--sw) * .6),52vh);font-family:Inter,-apple-system,sans-serif;color:var(--text)}
+.zbc{--sw:clamp(340px,62vw,1040px);--sh:min(calc(var(--sw) * .62),64vh);font-family:Inter,-apple-system,sans-serif;color:var(--text)}
 .zbc-track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;outline:none;padding:10px 0 8px}
 .zbc-track::-webkit-scrollbar{display:none}
 .zbc-track:active{cursor:grabbing}
 .zbc-slide{flex:0 0 var(--sw);scroll-snap-align:center;perspective:1600px;user-select:none;-webkit-user-select:none}
-.zbc-stage{cursor:pointer;height:var(--sh);display:flex;align-items:center;justify-content:center;container-type:size;will-change:transform,opacity;transform:scale(.84);opacity:.4;padding:0 4%}
+.zbc-stage{cursor:pointer;height:var(--sh);display:flex;align-items:center;justify-content:center;container-type:size;will-change:transform,opacity;transform:scale(.84);opacity:.4;padding:0 2%}
 .zbc-dev{position:relative;isolation:isolate;width:min(100cqw,calc(100cqh * var(--ar)));aspect-ratio:var(--ar)}
 .zbc-dev::after{content:"";position:absolute;left:4%;right:4%;bottom:-6%;height:9%;z-index:-1;background:radial-gradient(closest-side,rgba(0,0,0,.7),rgba(0,0,0,.25) 60%,transparent);pointer-events:none}
 .zbc-cap{text-align:center;padding:26px 20px 0;opacity:0;visibility:hidden;transition:opacity .25s}
@@ -380,6 +380,6 @@ const CSS = `
 .zbc-hint-touch{display:none}
 @media (pointer:coarse){.zbc-hint-touch{display:inline}.zbc-hint-mouse{display:none}}
 .zbc-dots span{height:6px;border-radius:6px;background:var(--text);transition:width .4s cubic-bezier(.16,1,.3,1),opacity .4s}
-@media (max-width:760px){.zbc{--sw:62vw;--sh:min(calc(var(--sw) * .95),50vh)}.zbc-cap{margin:0 -19vw}.zbc-arrow{display:none}}
+@media (max-width:760px){.zbc{--sw:80vw;--sh:min(calc(var(--sw) * .95),56vh)}.zbc-cap{margin:0 -10vw}.zbc-arrow{display:none}}
 @media (prefers-reduced-motion:reduce){.zbc-stage{transform:none !important}}
 `;

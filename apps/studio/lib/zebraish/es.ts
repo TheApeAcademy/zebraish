@@ -239,6 +239,9 @@ const PAGES: Record<string, string> = {
     "Portfolio para un creador de moda y estilo de vida con base en Barcelona. Centrado en las cifras, nativo de TikTok y con flujo de colaboraciones con marcas.",
   "Children’s Ministry": "Ministerio infantil",
   "Website for the MFM children’s ministry.": "Web para el ministerio infantil de MFM.",
+  "One World for Your Kids' Team": "Un mundo para todo tu equipo infantil",
+  "Start a club": "Crea un club",
+  "One world for a whole kids' team. Clubhouse, crew and safety tools for children's ministries, kids' clubs and schools.": "Un mundo para todo un equipo infantil. Club, equipo y herramientas de seguridad para ministerios infantiles, clubes y colegios.",
   "Bold educational platform with a strong identity, structured content and a no-nonsense conversion flow.":
     "Plataforma educativa contundente, con identidad fuerte, contenido estructurado y un flujo de conversión directo.",
   "A Nigerian kitchen where customers browse the menu and order food online.":
