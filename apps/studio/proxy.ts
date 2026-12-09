@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { COLLAB_COOKIE_NAME } from "@/lib/collaborator-cookie";
-import { LANG_COOKIE } from "@/lib/i18n/dictionary";
+import { DEFAULT_LANG, LANG_COOKIE } from "@/lib/i18n/dictionary";
+import { getPitch } from "@/lib/zebraish/pitches";
 
 export function proxy(request: NextRequest) {
   // ?lang=en / ?lang=es on any page (links in pitch emails) sets the site
@@ -13,6 +14,19 @@ export function proxy(request: NextRequest) {
     const res = NextResponse.redirect(url);
     res.cookies.set(LANG_COOKIE, lang, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" });
     return res;
+  }
+
+  // A pitch page is written in its prospect's language. A first visit (no
+  // language chosen yet) takes that language, so a Spanish pitch from an email
+  // link doesn't open in the English default. A visitor who already picked one keeps it.
+  const pitchSlug = /^\/p\/([^/]+)\/?$/.exec(request.nextUrl.pathname)?.[1];
+  if (pitchSlug && !request.cookies.get(LANG_COOKIE)) {
+    const pitchLang = getPitch(pitchSlug)?.lang;
+    if (pitchLang && pitchLang !== DEFAULT_LANG) {
+      const url = request.nextUrl.clone();
+      url.searchParams.set("lang", pitchLang);
+      return NextResponse.redirect(url);
+    }
   }
 
   // Collaborators authenticate with a private access code (a cookie), not a
