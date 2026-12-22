@@ -100,8 +100,8 @@ const PAGES: Record<string, string> = {
   // Home: work
   "01 · Selected Work": "01 · Trabajos seleccionados",
   "REAL WORK. REAL PROOF.": "TRABAJO REAL. PRUEBAS REALES.",
-  "Fifteen live sites, fifteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
-    "Quince webs en vivo, quince mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
+  "Fourteen live sites, fourteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
+    "Catorce webs en vivo, catorce mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
   "These projects were built by the founder, some before Zebraish Studio existed as a name. They're shown here as honest proof of capability, not as claimed Zebraish Studio client work.":
     "Estos proyectos los creó el fundador, algunos antes de que Zebraish Studio existiera como nombre. Se muestran como prueba honesta de capacidad, no como trabajos de clientes de Zebraish Studio.",
   "View All Work": "Ver todos los trabajos",
@@ -368,7 +368,6 @@ const PAGES: Record<string, string> = {
   "A luxury beauty salon site made for browsing services and booking.": "La web de un salón de belleza de lujo, pensada para ver servicios y reservar.",
   "A ready-to-wear label with a quiet, editorial storefront.": "Una marca de prêt-à-porter con una tienda sobria y editorial.",
   "A wood-fired restaurant with its menus, atmosphere and reservations.": "Un restaurante de leña con sus cartas, su ambiente y reservas.",
-  "Interactive stories that talk back to the reader.": "Historias interactivas que responden al lector.",
   "An urban art platform with a layer of intelligence on top.": "Una plataforma de arte urbano con una capa de inteligencia.",
   "The portfolio of a product and frontend builder.": "El portfolio de un creador de producto y frontend.",
   "Build something like this": "Crea algo así",
@@ -459,7 +458,6 @@ const PAGES: Record<string, string> = {
   "Shop": "Tienda",
   "Wood-Fired Restaurant": "Restaurante de horno de leña",
   "Reserve": "Reservar",
-  "Stories That Talk Back": "Historias que te responden",
   "Play": "Jugar",
   "Urban Art Intelligence": "Inteligencia de arte urbano",
   "Product & Frontend Builder": "Producto y frontend",

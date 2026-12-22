@@ -52,8 +52,6 @@ export const SITES: Site[] = [
     blurb: "Creator portfolio for a Barcelona-based fashion and lifestyle creator. Stats-forward, TikTok-native, with a brand collab flow." },
   { name: "APE ACADEMY", tagline: "Academic Excellence", category: "Education", host: "deploy-1-p1ke.vercel.app", shot: "/zb/assets/sites/ape-academy.webp", cta: "Enrol", accent: "#1f7a4d", device: "ultrawide",
     blurb: "Bold educational platform with a strong identity, structured content and a no-nonsense conversion flow." },
-  { name: "PADI", tagline: "Stories That Talk Back", category: "Entertainment", host: "padi-three.vercel.app", shot: "/zb/assets/sites/padi.webp", cta: "Play", accent: "#8b5cf6", device: "fold",
-    blurb: "Interactive stories that talk back to the reader." },
   { name: "EMBER & SALT", tagline: "Wood-Fired Restaurant", category: "Food & Drink", host: "ember-salt-restaurant.vercel.app", shot: "/zb/assets/sites/ember.webp", video: "/zb/assets/sites/ember.mp4", poster: "/zb/assets/sites/ember-poster.webp", cta: "Reserve", accent: "#d9772b", device: "iphoneL",
     blurb: "A wood-fired restaurant with its menus, atmosphere and reservations." },
   { name: "PM PORTFOLIO", tagline: "Product & Frontend Builder", category: "Tech", host: "pm-portfolio-steel-rho.vercel.app", shot: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&h=875&fit=crop&auto=format&q=75", video: "/zb/assets/sites/pm-portfolio.mp4", poster: "/zb/assets/sites/pm-portfolio-poster.webp", cta: "View", accent: "#3d7ef0", device: "browser",
