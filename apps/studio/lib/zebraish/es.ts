@@ -227,6 +227,8 @@ const PAGES: Record<string, string> = {
   "We give them form.": "Nosotros les damos forma.",
 
   // Experience
+  "A London house of 44 concentrated oud oils. Blender-rendered bottles that travel with you down the page, six scent families and a three-question scent finder.":
+    "Una casa londinense de 44 aceites de oud concentrados. Frascos renderizados en Blender que te acompañan al bajar por la página, seis familias de aromas y un buscador de fragancias en tres preguntas.",
   "Minimal editorial fashion site with a hover-reveal product grid and WhatsApp ordering, built for Snapchat-native buyers.":
     "Web de moda editorial y minimalista con una cuadrícula de productos que se revela al pasar el ratón y pedidos por WhatsApp, pensada para compradores de Snapchat.",
   "High-impact brand site. Aggressive typography, a dramatic dark palette and a conversion-focused layout.":
@@ -444,6 +446,7 @@ const PAGES: Record<string, string> = {
   "Enter": "Entrar",
   "Fashion & Lifestyle Creator": "Creador de moda y estilo de vida",
   "Collab": "Colaborar",
+  "Crafted for Presence": "Hecho para hacerse notar",
   "Arabian Luxury Perfumery": "Perfumería árabe de lujo",
   "Order": "Pedir",
   "Culinary Excellence": "Excelencia culinaria",

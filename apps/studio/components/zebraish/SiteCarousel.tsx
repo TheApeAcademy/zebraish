@@ -134,9 +134,24 @@ const DEVICES: Record<DeviceKind, { ar: number; parts: Part[] }> = {
   ] },
 };
 
+// A screen recording: loads nothing until it's on screen, plays only while visible,
+// and stays on its poster for visitors who ask for reduced motion.
+function ScreenVideo({ site }: { site: Site }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.25 });
+    io.observe(v);
+    return () => io.disconnect();
+  }, []);
+  return <video ref={ref} src={site.video} poster={site.shot} muted loop playsInline preload="none" draggable={false} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: site.pos ?? "top center", display: "block" }} />;
+}
+
 function Screen({ site }: { site: Site }) {
   // A cover that fails to load (say the image host is down) falls back to the poster.
   const [failed, setFailed] = useState(false);
+  if (site.video) return <ScreenVideo site={site} />;
   if (site.shot && !failed) {
     // eslint-disable-next-line @next/next/no-img-element
     return <img src={site.shot} alt="" loading="lazy" decoding="async" draggable={false} onError={() => setFailed(true)} style={{ width: "100%", height: "100%", objectFit: site.fit ?? "cover", objectPosition: site.pos ?? (site.fit ? "center" : "top center"), display: "block", background: site.screenBg, padding: site.fit ? (site.pad ?? "3%") : undefined, boxSizing: "border-box" }} />;
