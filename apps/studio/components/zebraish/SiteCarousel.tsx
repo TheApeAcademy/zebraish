@@ -145,7 +145,7 @@ function ScreenVideo({ site }: { site: Site }) {
     io.observe(v);
     return () => io.disconnect();
   }, []);
-  return <video ref={ref} src={site.video} poster={site.shot} muted loop playsInline preload="none" draggable={false} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: site.pos ?? "top center", display: "block" }} />;
+  return <video ref={ref} src={site.video} poster={site.poster ?? site.shot} muted loop playsInline preload="none" draggable={false} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: site.pos ?? "top center", display: "block" }} />;
 }
 
 function Screen({ site }: { site: Site }) {
