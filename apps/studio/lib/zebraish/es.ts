@@ -100,8 +100,8 @@ const PAGES: Record<string, string> = {
   // Home: work
   "01 · Selected Work": "01 · Trabajos seleccionados",
   "REAL WORK. REAL PROOF.": "TRABAJO REAL. PRUEBAS REALES.",
-  "Fourteen live sites, fourteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
-    "Catorce webs en vivo, catorce mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
+  "Thirteen live sites, thirteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on.":
+    "Trece webs en vivo, trece mundos distintos, creadas por el fundador antes y durante la formación de Zebraish Studio. Esta es la capacidad sobre la que se construye el Studio.",
   "These projects were built by the founder, some before Zebraish Studio existed as a name. They're shown here as honest proof of capability, not as claimed Zebraish Studio client work.":
     "Estos proyectos los creó el fundador, algunos antes de que Zebraish Studio existiera como nombre. Se muestran como prueba honesta de capacidad, no como trabajos de clientes de Zebraish Studio.",
   "View All Work": "Ver todos los trabajos",
@@ -136,9 +136,6 @@ const PAGES: Record<string, string> = {
   "Custom magnetic cursor, scrolling marquee, French-named product grid. Bold. Cold. Unforgettable.":
     "Cursor magnético personalizado, marquesina en movimiento y cuadrícula de productos con nombres franceses. Atrevido. Frío. Inolvidable.",
   "High Fashion": "Alta moda",
-  "Ember & Salt: Wood-Fired Restaurant": "Ember & Salt: restaurante de horno de leña",
-  "CSS animated flame, warm ember palette, seasonal menu tabs, reservation CTA. You can almost smell the smoke.":
-    "Llama animada con CSS, paleta cálida de brasas, pestañas de carta de temporada y botón de reserva. Casi se huele el humo.",
   "Restaurant": "Restaurante",
   "Animation": "Animación",
   "Reverie: Luxury Beauty Salon": "Reverie: salón de belleza de lujo",
@@ -456,7 +453,6 @@ const PAGES: Record<string, string> = {
   "Book": "Reservar",
   "Luxury Ready-to-Wear": "Prêt-à-porter de lujo",
   "Shop": "Tienda",
-  "Wood-Fired Restaurant": "Restaurante de horno de leña",
   "Reserve": "Reservar",
   "Play": "Jugar",
   "Urban Art Intelligence": "Inteligencia de arte urbano",

@@ -146,7 +146,6 @@ class Component extends DCLogic {
       ['APE ACADEMY', 'Academic Excellence', '/zb/assets/Screenshot_20260412-220250_Chrome.png', 'Ape Academy: Academic Excellence', 'Clean, bold educational platform. Strong brand identity, structured content layout, and a no-nonsense conversion flow built for serious learners.', ['Education', 'Dark Theme', 'Bold'], 'Education', 'https://deploy-1-p1ke.vercel.app/', 4, '200px'],
       ['AAURA', 'Arabian Luxury Perfumery', '/zb/assets/ae7685b3f6993315e423325f7889a7f4.jpg', 'AAURA: Arabian Luxury Perfumery', 'Animated gold particle field, arabesque typography, WhatsApp ordering. Every pixel drips with money.', ['Luxury', 'Canvas FX', 'Arabic'], 'Fragrance', 'https://aaura-perfume.vercel.app/', 4, '200px'],
       ['NOIR ATELIER', 'Luxury Ready-to-Wear', U('photo-1509631179647-0177331693ae'), 'NOIR ATELIER: Luxury Ready-to-Wear', 'Custom magnetic cursor, scrolling marquee, French-named product grid. Bold. Cold. Unforgettable.', ['High Fashion', 'B&W'], 'Apparel', 'https://noir-atelier-clothing.vercel.app/', 6, '240px'],
-      ['EMBER & SALT', 'Wood-Fired Restaurant', U('photo-1414235077428-338989a2e8c0'), 'Ember & Salt: Wood-Fired Restaurant', 'CSS animated flame, warm ember palette, seasonal menu tabs, reservation CTA. You can almost smell the smoke.', ['Restaurant', 'Animation'], 'Food & Drink', 'https://ember-salt-restaurant.vercel.app/', 6, '240px'],
       ['REVERIE', 'Luxury Beauty Salon', '/zb/assets/4c7faa2cf965371c0d8c790e9d5f61a1.jpg', 'Reverie: Luxury Beauty Salon', 'Soft marble luxury aesthetic. Services grid, team showcase, WhatsApp booking integration.', ['Beauty', 'Marble'], 'Beauty', 'https://reverie-salon.vercel.app/', 12, '240px'],
     ].map((r, i) => ({ name: r[0], tag: r[1], img: r[2], title: r[3], desc: r[4], tags: r[5], industry: r[6], url: r[7], span: r[8], h: r[9], num: String(i + 1).padStart(2, '0'), wide: i === 2, descTop: i !== 2, bodyPad: i === 2 ? '28px 32px' : '20px 22px 22px', bodyDisplay: i === 2 ? 'grid' : 'block' }));
     return { isLight: theme === 'light',
@@ -440,7 +439,7 @@ function template(v) {
           <h2 data-hr="1" style={{"fontSize":"clamp(44px,6vw,88px)","fontWeight":"900","lineHeight":".94","letterSpacing":"-.03em","margin":"0 0 18px"}}>{"REAL WORK. REAL PROOF."}</h2>
           {" "}
           <p data-hr="1" style={{"fontSize":"17px","lineHeight":"1.7","color":"var(--text-muted)","maxWidth":"500px","margin":"0"}}>
-            {"Fourteen live sites, fourteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on."}
+            {"Thirteen live sites, thirteen different worlds, built by the founder before and during the formation of Zebraish Studio. This is the capability the Studio is built on."}
           </p>
           {" "}
           <SiteCarousel />

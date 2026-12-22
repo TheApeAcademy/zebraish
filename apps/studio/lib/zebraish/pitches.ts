@@ -24,7 +24,6 @@ export type Pitch = {
 const S = {
   reverie: { name: "Reverie", what: "Salón de belleza con reservas online", host: "reverie-salon.vercel.app", shot: "/zb/assets/sites/reverie.webp" },
   hotChef: { name: "Hot Chef", what: "Restaurante con carta y pedidos", host: "hot-chef.vercel.app", shot: "/zb/assets/sites/hot-chef.webp" },
-  ember: { name: "Ember & Salt", what: "Restaurante a la brasa con reservas", host: "ember-salt-restaurant.vercel.app", shot: "/zb/assets/sites/ember.webp" },
   malaak: { name: "Malaak", what: "Moda con pedidos por WhatsApp", host: "malaak-abaya.vercel.app", shot: "/zb/assets/sites/malaak.webp" },
   noir: { name: "Noir Atelier", what: "Tienda de ropa editorial", host: "noir-atelier-clothing.vercel.app", shot: "/zb/assets/sites/noir.webp" },
   aaura: { name: "Aaura", what: "Perfumería de lujo", host: "aaura-perfume.vercel.app", shot: "/zb/assets/sites/aaura.webp" },
@@ -35,7 +34,6 @@ const S = {
 const S_EN = {
   reverie: { ...S.reverie, what: "Luxury salon with online booking" },
   hotChef: { ...S.hotChef, what: "Restaurant with menu and ordering" },
-  ember: { ...S.ember, what: "Wood-fired restaurant with reservations" },
   aaura: { ...S.aaura, what: "Luxury perfume house" },
 };
 
@@ -84,7 +82,7 @@ export const PITCHES: Pitch[] = [
       { t: "Español e inglés", d: "Triana recibe turistas cada día. La web les habla en su idioma." },
       { t: "Aparecer en Google", d: "Preparada para \"dónde comer en Triana\" y conectada con Google Maps." },
     ],
-    samples: [S.ember, S.hotChef],
+    samples: [S.hotChef],
   },
   {
     slug: "chef-alex-trim",
@@ -107,7 +105,7 @@ export const PITCHES: Pitch[] = [
       { t: "Press and partners", d: "Your story from Alinea and Tru, plus your brand work, in one place for clients and sponsors." },
       { t: "Found in Naples", d: "Built to show up when someone searches for a private chef in Naples or Southwest Florida." },
     ],
-    samples: [S_EN.ember, S_EN.hotChef],
+    samples: [S_EN.hotChef],
   },
   {
     slug: "lavishleestyled",
