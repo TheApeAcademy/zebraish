@@ -557,7 +557,7 @@ export function ThreeDPage() {
             </li>
             <li style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               <span style={{ fontSize: "30px", fontWeight: "900", letterSpacing: "-.02em" }}>Launch</span>
-              <span style={{ fontSize: "17px", lineHeight: "1.5" }}>It goes live on your domain. The code and the 3D files are yours.</span>
+              <span style={{ fontSize: "17px", lineHeight: "1.5" }}>It goes live on your domain. Once it’s paid, the code and the finished 3D models are yours.</span>
             </li>
           </ol>
         </div>

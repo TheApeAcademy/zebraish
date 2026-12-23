@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   description: "The terms that govern working with Zebraish Studio.",
 };
 
-const LAST_UPDATED = "August 25, 2026";
-const LAST_UPDATED_ES = "25 de agosto de 2026";
+const LAST_UPDATED = "December 23, 2026";
+const LAST_UPDATED_ES = "23 de diciembre de 2026";
 
 const SECTIONS_EN: { heading: string; body: React.ReactNode }[] = [
   {
@@ -79,7 +79,8 @@ const SECTIONS_EN: { heading: string; body: React.ReactNode }[] = [
         project) transfers to you once the project is paid in full. Zebraish retains the right to reuse
         general-purpose components, patterns, and know-how that aren&apos;t specific to your project in future work
         for other clients. Third-party tools, libraries, and services used in your project remain governed by
-        their own licenses.
+        their own licenses. Working files, such as Blender project files, aren&apos;t included unless we agree it
+        in writing.
       </p>
     ),
   },
@@ -183,6 +184,7 @@ const SECTIONS_ES: { heading: string; body: React.ReactNode }[] = [
         Zebraish se reserva el derecho de reutilizar componentes, patrones y conocimientos de propósito general que
         no sean específicos de tu proyecto en trabajos futuros para otros clientes. Las herramientas, librerías y
         servicios de terceros utilizados en tu proyecto siguen rigiéndose por sus propias licencias.
+        Los archivos de trabajo, como los proyectos de Blender, no están incluidos salvo que lo acordemos por escrito.
       </p>
     ),
   },

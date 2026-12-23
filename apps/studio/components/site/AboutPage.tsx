@@ -51,7 +51,7 @@ export function AboutPage() {
           </h1>
           <p style={{ margin: "0", maxWidth: "44ch", fontSize: "19px", lineHeight: "1.5" }}>
             <strong>The founder, Zebraish Studio.</strong>
-            {" No templates. No agency bloat. You work with me directly, and all code, files and assets are yours forever."}
+            {" No templates. No agency bloat. You work with me directly, and once it’s paid, the finished site and its code are yours."}
           </p>
         </div>
         <canvas
