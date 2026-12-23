@@ -156,7 +156,7 @@ const PAGES: Record<string, string> = {
   "We build it": "Lo construimos",
   "You get a live preview link. We refine it until it’s right.": "Recibes un enlace de vista previa. Lo pulimos hasta que quede bien.",
   "You launch": "Lo lanzas",
-  "It goes live on your domain. The code and files are yours.": "Sale en tu dominio. El código y los archivos son tuyos.",
+  "It goes live on your domain. Once it’s paid, the finished site and its code are yours.": "Sale en tu dominio. Una vez pagada, la web terminada y su código son tuyos.",
   "Bigger than": "Más que",
   "a studio.": "un estudio.",
   "Studio is open now. The rest of Zebraish is being built in the open.": "El estudio ya está abierto. El resto de Zebraish se construye a la vista de todos.",

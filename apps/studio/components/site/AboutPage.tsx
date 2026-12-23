@@ -289,7 +289,7 @@ export function AboutPage() {
             </li>
             <li style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               <span style={{ fontSize: "30px", fontWeight: "900", letterSpacing: "-.02em" }}>You launch</span>
-              <span style={{ fontSize: "17px", lineHeight: "1.5", color: "#b9bcbe" }}>It goes live on your domain. The code and files are yours.</span>
+              <span style={{ fontSize: "17px", lineHeight: "1.5", color: "#b9bcbe" }}>It goes live on your domain. Once it’s paid, the finished site and its code are yours.</span>
             </li>
           </ol>
         </div>
