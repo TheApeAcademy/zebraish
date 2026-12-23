@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo } from "next/font/google";
+import { ARRIVE } from "@/components/site/arrive";
 import "./site.css";
 
 // The public site: Home, Work, 3D, About, Start and Track. Styles are inline plus site.css; no Tailwind here.
@@ -17,5 +18,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#0a0a0b" };
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
-  return <div className={archivo.className}>{children}</div>;
+  return (
+    <div className={archivo.className}>
+      <script dangerouslySetInnerHTML={{ __html: ARRIVE }} />
+      {children}
+    </div>
+  );
 }
