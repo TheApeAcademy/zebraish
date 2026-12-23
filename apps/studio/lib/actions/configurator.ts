@@ -141,7 +141,7 @@ export async function saveProjectConfiguration(
       to: emailFrom(typeof a.email === "string" ? a.email : null, input.clientContact),
       projectCode: row.project_code,
       clientName: input.clientName,
-      projectType: getProjectType(input.projectType)?.label ?? input.projectType,
+      projectType: a.experience === "3d" ? "3D world" : (getProjectType(input.projectType)?.label ?? input.projectType),
       grade: typeof a.grade === "string" ? `${a.grade} ${a.grade_name ?? ""}`.trim() : undefined,
       estimate: input.quotedPrice || undefined,
       channel: typeof a.contact_channel === "string" ? CHANNEL_LABELS[a.contact_channel] : undefined,

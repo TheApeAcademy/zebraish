@@ -9,10 +9,7 @@ import type { NextConfig } from "next";
 // is the stricter long-term option, but needs per-request nonce generation
 // in proxy.ts that doesn't exist yet.
 //
-// Zebraish pages also need: Google Fonts (Inter, Fraunces), blob: images
-// (three.js GLTFLoader decodes the zebra head's textures from blob URLs, which
-// its ImageBitmapLoader also fetches, hence connect-src blob:) and
-// https: frames (case studies play each client's live site in a browser frame).
+// The pitch pages (/p) load Google Fonts and frame client sites over https.
 const SUPABASE_URL = "https://rxyqoaucuwdgpbzgfjqp.supabase.co";
 
 const csp = [
@@ -49,6 +46,18 @@ const nextConfig: NextConfig = {
       // ceiling (see MAX_TOTAL_ATTACHMENT_BYTES in lib/actions/collaborate.ts).
       bodySizeLimit: "4mb",
     },
+  },
+  // Addresses from the previous site, still in emails, pitches and search results.
+  async redirects() {
+    const has = (key: string, value?: string) => [{ type: "query" as const, key, ...(value ? { value } : {}) }];
+    return [
+      { source: "/studio", has: has("build"), destination: "/start", permanent: false },
+      { source: "/studio", has: has("track", "1"), destination: "/track", permanent: false },
+      { source: "/studio", has: has("track", "(?<token>.+)"), destination: "/track?token=:token", permanent: false },
+      { source: "/studio", destination: "/", permanent: true },
+      { source: "/world", destination: "/about", permanent: true },
+      { source: "/work/:id", destination: "/work", permanent: true },
+    ];
   },
   async headers() {
     return [
