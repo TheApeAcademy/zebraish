@@ -211,8 +211,8 @@ export const complexityStep: CatalogueStep = {
   id: "complexity",
   question: "How complex is this, realistically?",
   questionEs: "¿Qué tan complejo es esto, realmente?",
-  helper: "This adjusts the whole project price to reflect the extra work.",
-  helperEs: "Esto ajusta el precio total del proyecto para reflejar el trabajo extra.",
+  helper: "This tells us how much work the project needs.",
+  helperEs: "Así sabemos cuánto trabajo necesita el proyecto.",
   type: "single",
   role: "multiplier",
   options: [
@@ -264,8 +264,8 @@ export const maintenanceStep: CatalogueStep = {
   type: "single",
   options: [
     { id: "none", label: "Just the 30-day post-launch support (included)", labelEs: "Solo los 30 días de soporte post-lanzamiento (incluido)", price: 0, included: true },
-    { id: "monthly", label: "Monthly maintenance: €30/month", labelEs: "Mantenimiento mensual: 30 €/mes", price: 30, unit: "per_month" },
-    { id: "full", label: "Full maintenance package: €90/month", labelEs: "Paquete de mantenimiento completo: 90 €/mes", price: 90, unit: "per_month" },
+    { id: "monthly", label: "Monthly maintenance", labelEs: "Mantenimiento mensual", price: 30, unit: "per_month" },
+    { id: "full", label: "Full maintenance package", labelEs: "Paquete de mantenimiento completo", price: 90, unit: "per_month" },
   ],
   optional: true,
 };

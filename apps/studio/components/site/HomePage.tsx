@@ -460,7 +460,6 @@ export function HomePage() {
                   >
                     Websites
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>From €90</span>
                 </a>
                 <a
                   className="svc"
@@ -494,7 +493,6 @@ export function HomePage() {
                   >
                     Online stores
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>From €440</span>
                 </a>
                 <a
                   className="svc"
@@ -528,7 +526,6 @@ export function HomePage() {
                   >
                     Web apps
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>From €705</span>
                 </a>
                 <a
                   className="svc"
@@ -562,7 +559,6 @@ export function HomePage() {
                   >
                     AI products
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>From €590</span>
                 </a>
                 <a
                   className="svc"
@@ -596,7 +592,6 @@ export function HomePage() {
                   >
                     Branding
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>From €120</span>
                 </a>
                 <a
                   className="svc"
@@ -630,7 +625,6 @@ export function HomePage() {
                   >
                     3D worlds
                   </span>
-                  <span style={{ fontSize: "18px", fontWeight: "600" }}>Quoted per project</span>
                 </a>
               </div>
               <div

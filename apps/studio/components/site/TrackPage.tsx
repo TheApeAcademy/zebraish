@@ -58,9 +58,9 @@ const EXAMPLE: View = {
     first_name: "",
     project_type: "website",
     status: "client_review",
-    price: 235,
+    price: null,
     currency: "EUR",
-    price_confirmed: true,
+    price_confirmed: false,
     price_confirmed_at: null,
     payable: false,
     configuration: { idea: "A home for my candle brand, for people buying gifts." },
@@ -171,7 +171,22 @@ function Messages({ view, token, onSent, children }: { view: View; token: string
           view.messages.map((m) => {
             const mine = m.sender_type === "client";
             return (
-              <div key={m.id} style={{ alignSelf: mine ? "flex-end" : "flex-start", maxWidth: "82%", padding: "16px 22px", borderRadius: 26, background: mine ? INK : "#e3e5e6", color: mine ? PAPER : INK, fontSize: 18, lineHeight: 1.45, fontWeight: 500, overflowWrap: "anywhere", whiteSpace: "pre-line" }}>
+              <div
+                key={m.id}
+                style={{
+                  alignSelf: mine ? "flex-end" : "flex-start",
+                  maxWidth: "82%",
+                  padding: "16px 22px",
+                  borderRadius: 26,
+                  background: mine ? INK : "#e3e5e6",
+                  color: mine ? PAPER : INK,
+                  fontSize: 18,
+                  lineHeight: 1.45,
+                  fontWeight: 500,
+                  overflowWrap: "anywhere",
+                  whiteSpace: "pre-line",
+                }}
+              >
                 {m.body}
               </div>
             );
@@ -246,7 +261,7 @@ export function TrackPage({ token: linked }: { token?: string }) {
   }, [to]);
 
   const o = view?.overview;
-  const cfg = (o?.configuration ?? {}) as Answers & { idea?: string; experience?: string; world?: string; initial_estimate?: number };
+  const cfg = (o?.configuration ?? {}) as Answers & { idea?: string; experience?: string; world?: string };
   const kind = cfg.experience === "3d" ? "3D world" : (o?.project_type && getProjectType(o.project_type)?.label) || "Project";
   const picks = cfg.experience === "3d" ? [tr(String(cfg.world ?? ""), lang)].filter(Boolean) : o?.project_type ? describeSelections(o.project_type, cfg, lang) : [];
   const waiting = view?.tracker?.hold_state === "awaiting_client" || o?.status === "client_review" || o?.status === "awaiting_information";
@@ -342,22 +357,20 @@ export function TrackPage({ token: linked }: { token?: string }) {
         <section style={{ background: PAPER, color: INK }}>
           <div style={{ ...wrap, paddingTop: "clamp(56px, 7vw, 110px)", paddingBottom: "clamp(64px, 8vw, 120px)", display: "flex", flexWrap: "wrap", gap: "56px 7%" }}>
             <div style={{ flex: "1 1 340px", display: "flex", flexDirection: "column", gap: 40 }}>
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 10 }}>
-                <h2 style={h2}>{o.price_confirmed ? "Final price" : "Initial estimate"}</h2>
-                <span style={{ fontSize: o.price ? "clamp(76px, 8.5vw, 130px)" : "clamp(56px, 6vw, 92px)", fontWeight: 900, lineHeight: 0.9, letterSpacing: "-.04em" }}>{o.price ? money(Number(o.price), lang, o.currency) : "Quoted"}</span>
-                <span style={{ fontSize: 18, lineHeight: 1.5 }}>
-                  {o.price_confirmed
-                    ? cfg.initial_estimate && Number(cfg.initial_estimate) !== Number(o.price)
-                      ? `Confirmed after review (estimate was ${money(Number(cfg.initial_estimate), lang, o.currency)}).`
-                      : "Confirmed after review."
-                    : "We're reviewing your brief. We'll text you the final price, usually within 48 hours."}
-                </span>
-                {o.payable && token ? (
-                  <a className="cta" href={`/start/pay?token=${encodeURIComponent(token)}`} style={{ ...pill("#36d49a", INK), marginTop: 14 }}>
-                    {es ? "Pagar" : "Pay"} {o.price ? money(Number(o.price), lang, o.currency) : ""}
-                  </a>
-                ) : null}
-              </div>
+              {token ? (
+                <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 10 }}>
+                  <h2 style={h2}>{o.price_confirmed ? "Final price" : "Your price"}</h2>
+                  <span style={{ fontSize: o.price_confirmed && o.price ? "clamp(76px, 8.5vw, 130px)" : "clamp(56px, 6vw, 92px)", fontWeight: 900, lineHeight: 0.9, letterSpacing: "-.04em" }}>
+                    {o.price_confirmed && o.price ? money(Number(o.price), lang, o.currency) : "Coming up"}
+                  </span>
+                  <span style={{ fontSize: 18, lineHeight: 1.5 }}>{o.price_confirmed ? "Confirmed after review." : "We're reviewing your brief. We'll text you the final price, usually within 48 hours."}</span>
+                  {o.payable && token ? (
+                    <a className="cta" href={`/start/pay?token=${encodeURIComponent(token)}`} style={{ ...pill("#36d49a", INK), marginTop: 14 }}>
+                      {es ? "Pagar" : "Pay"} {o.price ? money(Number(o.price), lang, o.currency) : ""}
+                    </a>
+                  ) : null}
+                </div>
+              ) : null}
               {cfg.idea || picks.length ? (
                 <div style={{ borderTop: `2px solid ${INK}`, paddingTop: 22 }}>
                   <h2 style={{ ...h2, marginBottom: 10 }}>Your brief</h2>

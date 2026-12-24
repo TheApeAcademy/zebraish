@@ -112,7 +112,7 @@ export function renderEmail(site: string, subject: string, c: EmailContent): Ren
 // Templates
 // ---------------------------------------------------------------------------
 
-type Brief = { code: string; firstName: string; projectType: string; grade?: string; estimate?: string; channel?: string; trackUrl: string };
+type Brief = { code: string; firstName: string; projectType: string; grade?: string; channel?: string; trackUrl: string };
 
 export function briefReceivedEmail(site: string, b: Brief): Rendered {
   return renderEmail(site, `We've got your brief · ${b.code}`, {
@@ -123,20 +123,19 @@ export function briefReceivedEmail(site: string, b: Brief): Rendered {
       "We review every brief personally. You'll get your final price, usually within 48 hours" + (b.channel ? `, on ${b.channel}.` : "."),
       "You can check progress, message us and pay from your private project page anytime.",
     ],
-    highlight: b.estimate ? { label: "Initial estimate", value: b.estimate, note: "A starting point. The final price is confirmed after review." } : undefined,
     rows: [{ label: "Project", value: b.projectType }, ...(b.grade ? [{ label: "Grade", value: b.grade }] : []), { label: "Reference", value: b.code }],
     cta: { label: "Track your project", href: b.trackUrl },
     footnote: "Keep this email. Your project link is private to you.",
   });
 }
 
-export function priceConfirmedEmail(site: string, p: { code: string; firstName: string; price: string; estimate?: string; trackUrl: string; payUrl: string }): Rendered {
+export function priceConfirmedEmail(site: string, p: { code: string; firstName: string; price: string; trackUrl: string; payUrl: string }): Rendered {
   return renderEmail(site, `Your final price is ready · ${p.code}`, {
     preheader: `Final price ${p.price}. Pay when you're ready and we start.`,
     kicker: `Final price · ${p.code}`,
     title: `${p.firstName}, your price is confirmed.`,
     body: ["We've reviewed your brief. Here's your final, fixed price. Pay when you're ready and we get building."],
-    highlight: { label: "Final price", value: p.price, note: p.estimate && p.estimate !== p.price ? `Your initial estimate was ${p.estimate}.` : undefined },
+    highlight: { label: "Final price", value: p.price },
     cta: { label: "Pay and start", href: p.payUrl },
     secondary: { label: "View project", href: p.trackUrl },
     footnote: "Questions about the price? Reply on WhatsApp or message us from your project page.",

@@ -58,7 +58,6 @@ export async function sendPriceConfirmedEmail(project: {
       code: project.project_code,
       firstName: firstName(project.client_name),
       price: formatMoney(Number(project.quoted_price), currency),
-      estimate: cfg.initial_estimate ? formatMoney(Number(cfg.initial_estimate), currency) : undefined,
       trackUrl: `${STUDIO_URL}/track?token=${token}`,
       payUrl: `${STUDIO_URL}/start/pay?token=${token}`,
     }),

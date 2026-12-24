@@ -76,8 +76,7 @@ const SECTIONS_ES: Section[] = [
     body: (
       <p>
         Cuidamos que la información del sitio sea correcta, pero puede contener errores o quedar desactualizada.
-        Los precios que muestra el configurador son estimaciones iniciales; el precio final se confirma tras revisar
-        cada proyecto. No respondemos del contenido de los sitios de terceros enlazados desde aquí.
+        No respondemos del contenido de los sitios de terceros enlazados desde aquí.
       </p>
     ),
   },
@@ -131,8 +130,7 @@ const SECTIONS_EN: Section[] = [
     body: (
       <p>
         We take care to keep the information on this site accurate, but it may contain errors or go out of date.
-        Prices shown by the project builder are initial estimates; the final price is confirmed after each project
-        is reviewed. We are not responsible for the content of third-party sites linked from here.
+        We are not responsible for the content of third-party sites linked from here.
       </p>
     ),
   },

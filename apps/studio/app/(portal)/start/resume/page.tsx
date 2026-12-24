@@ -4,6 +4,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { Configurator } from "@/components/configurator/Configurator";
 import { getProjectByToken } from "@/lib/actions/configurator";
 import type { Answers } from "@zebraish/lib/catalogue/types";
+import { redirect } from "next/navigation";
 import { getServerT } from "@/lib/i18n/server";
 
 export default async function StartResumePage({
@@ -13,6 +14,8 @@ export default async function StartResumePage({
 }) {
   const { token, payment } = await searchParams;
   const resumed = token ? await getProjectByToken(token) : null;
+  // Without a saved project there is nothing to resume: new projects start on the form.
+  if (!resumed) redirect("/start");
   const t = await getServerT();
 
   if (resumed && !["draft", "awaiting_payment"].includes(resumed.status)) {

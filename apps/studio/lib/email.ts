@@ -52,7 +52,6 @@ export async function sendClientBriefReceived(params: {
   clientName: string;
   projectType: string;
   grade?: string;
-  estimate?: number;
   channel?: string;
   accessToken: string;
 }) {
@@ -63,7 +62,6 @@ export async function sendClientBriefReceived(params: {
       firstName: firstName(params.clientName),
       projectType: params.projectType,
       grade: params.grade,
-      estimate: params.estimate ? formatMoney(params.estimate, "EUR") : undefined,
       channel: params.channel,
       trackUrl: trackUrl(params.accessToken),
     }),

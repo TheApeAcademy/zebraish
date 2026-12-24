@@ -143,7 +143,6 @@ export async function saveProjectConfiguration(
       clientName: input.clientName,
       projectType: a.experience === "3d" ? "3D world" : (getProjectType(input.projectType)?.label ?? input.projectType),
       grade: typeof a.grade === "string" ? `${a.grade} ${a.grade_name ?? ""}`.trim() : undefined,
-      estimate: input.quotedPrice || undefined,
       channel: typeof a.contact_channel === "string" ? CHANNEL_LABELS[a.contact_channel] : undefined,
       accessToken: row.access_token,
     });

@@ -5,8 +5,8 @@ import { siteMeta } from "@/lib/zebraish/meta";
 
 export const generateMetadata = (): Promise<Metadata> =>
   siteMeta("/start", {
-    en: ["Start a project · Zebraish Studio", "Tell us what you need, see your estimate as you choose, and get one flat price within 48 hours."],
-    es: ["Empieza un proyecto · Zebraish Studio", "Cuéntanos qué necesitas, mira tu estimación mientras eliges y recibe un precio cerrado en 48 horas."],
+    en: ["Start a project · Zebraish Studio", "Tell us what you need and get a visual direction and one flat price within 48 hours."],
+    es: ["Empieza un proyecto · Zebraish Studio", "Cuéntanos qué necesitas y recibe una dirección visual y un precio cerrado en 48 horas."],
   });
 
 export default async function Page({ searchParams }: PageProps<"/start">) {

@@ -56,8 +56,8 @@ const websiteKind: CatalogueStep = {
   id: "website_kind",
   question: "What kind of website is it?",
   questionEs: "¿Qué tipo de sitio web es?",
-  helper: "This doesn't change the price, it just helps us understand the project.",
-  helperEs: "Esto no cambia el precio, solo nos ayuda a entender el proyecto.",
+  helper: "This helps us understand the project.",
+  helperEs: "Nos ayuda a entender el proyecto.",
   type: "single",
   options: [
     ["Personal", "Personal"], ["Portfolio", "Portafolio"], ["Business", "Empresa"], ["Corporate", "Corporativo"],
@@ -129,8 +129,8 @@ const softwareTypeStep: CatalogueStep = {
   id: "software_type",
   question: "What type of software are you building?",
   questionEs: "¿Qué tipo de software vas a construir?",
-  helper: "Doesn't change the price, helps us scope it correctly.",
-  helperEs: "No cambia el precio, nos ayuda a dimensionarlo correctamente.",
+  helper: "This helps us scope it correctly.",
+  helperEs: "Nos ayuda a dimensionarlo correctamente.",
   type: "single",
   options: [
     ["Business management software", "Software de gestión empresarial"], ["CRM", "CRM"], ["ERP", "ERP"],

@@ -49,14 +49,16 @@ export default async function PayPage({
       <div className="mt-8 w-full max-w-md rounded-2xl border border-border bg-bg-card p-8">
         <h1 className="mb-1 text-lg font-semibold">{project.project_code}</h1>
         <p className="mb-6 text-sm text-fg-muted">{project.client_name}</p>
-        <p className="tabular-nums mb-6 text-3xl font-semibold text-accent">
-          {formatMoney(Number(project.quoted_price ?? 0), project.quoted_currency ?? "EUR")}
-        </p>
+        {pendingPrice ? null : (
+          <p className="tabular-nums mb-6 text-3xl font-semibold text-accent">
+            {formatMoney(Number(project.quoted_price ?? 0), project.quoted_currency ?? "EUR")}
+          </p>
+        )}
         {alreadyPaid ? (
           <p className="text-sm text-paid">{t("pay.page.alreadyPaid")}</p>
         ) : pendingPrice ? (
           <p className="text-sm text-fg-muted">
-            This is your initial estimate. We&apos;re reviewing your brief and will text you the final price, then you can pay here.
+            We&apos;re reviewing your brief and will send you the final price, then you can pay here.
           </p>
         ) : (
           <PaymentMethodSelector projectCode={project.project_code} />
