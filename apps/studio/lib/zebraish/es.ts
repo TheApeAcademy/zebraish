@@ -108,7 +108,7 @@ const PAGES: Record<string, string> = {
   "Heat": "Calor",
   "We built": "Construimos",
   "a whole town.": "un pueblo entero.",
-  "Champ Town is a 3D world where children read, play and learn. Watch it, then take it for a spin.": "Champ Town es un mundo 3D donde los niños leen, juegan y aprenden. Míralo y luego hazlo girar.",
+  "Champ Town is a 3D world where children read, play and learn. Take it for a spin, or watch the film.": "Champ Town es un mundo 3D donde los niños leen, juegan y aprenden. Hazlo girar o mira la película.",
   "Watch it": "Míralo",
   "Spin it": "Gíralo",
   "Walk around inside": "Pasea por dentro",
