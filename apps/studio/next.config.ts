@@ -56,7 +56,7 @@ const nextConfig: NextConfig = {
       { source: "/studio", has: has("track", "(?<token>.+)"), destination: "/track?token=:token", permanent: false },
       { source: "/studio", destination: "/", permanent: true },
       { source: "/world", destination: "/about", permanent: true },
-      { source: "/work/:id", destination: "/work", permanent: true },
+      { source: "/work/:id((?!maliks-aroma$).+)", destination: "/work", permanent: true },
     ];
   },
   async headers() {

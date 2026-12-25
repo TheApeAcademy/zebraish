@@ -133,7 +133,7 @@ export function mount(el, o = {}) {
     g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setIndex(idx);
     const m = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: { map: { value: tex }, off: { value: 0 }, n: { value: 15 } }, vertexShader: 'varying vec2 u; varying float z; void main(){ u=uv; vec4 p=modelViewMatrix*vec4(position,1.); z=-p.z; gl_Position=projectionMatrix*p; }',
       fragmentShader: `uniform sampler2D map; uniform float off, n; varying vec2 u; varying float z;
-      void main(){ float s=u.x*n+off, i=mod(floor(s),13.), f=fract(s); float lit=clamp(1.9-z*.1,.5,1.1);
+      void main(){ float s=u.x*n+off, i=mod(floor(s),14.), f=fract(s); float lit=clamp(1.9-z*.1,.5,1.1);
         if(f<.012||f>.988) discard;
         vec2 c=vec2(mod(i,4.),floor(i/4.)), l=vec2(clamp(f,.02,.98),clamp(u.y,.01,.99)); vec4 t=texture2D(map,vec2((c.x+l.x)/4.,1.-(c.y+1.-l.y)/4.),-.4);
         vec3 c3=t.rgb; if(u.y<.045||u.y>.955||f<.022||f>.978) c3=vec3(.96); if(gl_FrontFacing){ float b=sin(s*17.+sin(u.y*5.+s*2.)*1.5+u.y*3.); c3=mix(vec3(1.,.353,.122),vec3(.04),smoothstep(-.06,.06,b)); } gl_FragColor=vec4(c3*lit,1.); }` });

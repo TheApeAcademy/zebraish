@@ -139,7 +139,7 @@ export function WorkPage() {
               </p>
             </div>
           </a>
-          <a className="card" data-in="1" href="https://malikaroma.vercel.app" target="_blank" rel="noopener">
+          <a className="card" data-in="1" href="/work/maliks-aroma">
             <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#d9b23a" }}>
               <img src="/zb/site/malik.webp" alt="MALIK’S AROMA website" style={{ objectPosition: "50% 0" }} />
             </div>
@@ -165,7 +165,7 @@ export function WorkPage() {
                   Fragrance
                 </span>
               </div>
-              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A London house of 44 oud oils, with a scent finder.</p>
+              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A London house of 44 oud oils, with a bottle you can pick up.</p>
             </div>
           </a>
           <a className="card" data-in="1" href="https://hot-chef.vercel.app" target="_blank" rel="noopener">
@@ -287,8 +287,8 @@ export function WorkPage() {
             </div>
           </a>
           <a className="card" data-in="1" href="https://malaak-abaya.vercel.app" target="_blank" rel="noopener">
-            <div className="cpic" data-bend="1" style={{ aspectRatio: "1 / 1", background: "#1f5a52" }}>
-              <img src="/zb/site/malaak.webp" alt="MALAAK website" style={{ objectPosition: "70% 0" }} />
+            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#1f5a52" }}>
+              <img src="/zb/site/malaak.webp" alt="MALAAK website" style={{ objectPosition: "50% 0" }} />
             </div>
             <div style={{ background: "#f4f5f5" }}>
               <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
@@ -432,7 +432,7 @@ export function WorkPage() {
             </div>
           </a>
           <a className="card" data-in="1" href="https://christain-ten.vercel.app" target="_blank" rel="noopener">
-            <div className="cpic" data-bend="1" style={{ aspectRatio: "1 / 1", background: "#ff7ab8" }}>
+            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#ff7ab8" }}>
               <img src="/zb/site/prieto.webp" alt="CHRTT.PRIETO website" style={{ objectPosition: "50% 0" }} />
             </div>
             <div style={{ background: "#f4f5f5" }}>
