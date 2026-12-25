@@ -1,4 +1,4 @@
-// The 13 live projects on the homepage and Work page.
+// The 14 live projects on the homepage and Work page.
 // n name, c category, u address, d description, g width of the closed stripe, pos picture crop, bg/fg stage colours.
 export const SITES = [
   {
@@ -142,6 +142,17 @@ export const SITES = [
     g: 1.1,
     pos: "50% 0",
     bg: "#8a2be2",
+    fg: "#f4f5f5",
+  },
+  {
+    img: "/zb/site/noel.webp",
+    n: "NOEL",
+    c: "Gift",
+    u: "https://noel-gift-umber.vercel.app",
+    d: "A Christmas gift you send as a link: a sleigh drops it, they pull the ribbon.",
+    g: 0.7,
+    pos: "50% 40%",
+    bg: "#1c2a4a",
     fg: "#f4f5f5",
   },
 ];

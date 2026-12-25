@@ -4,8 +4,8 @@ import { siteMeta } from "@/lib/zebraish/meta";
 
 export const generateMetadata = (): Promise<Metadata> =>
   siteMeta("/work", {
-    en: ["Work · Zebraish Studio", "13 sites, all live: fashion, food, beauty, education and more. Open any of them."],
-    es: ["Trabajos · Zebraish Studio", "13 webs, todas en vivo: moda, comida, belleza, educación y más. Abre la que quieras."],
+    en: ["Work · Zebraish Studio", "14 sites, all live: fashion, food, beauty, education and more. Open any of them."],
+    es: ["Trabajos · Zebraish Studio", "14 webs, todas en vivo: moda, comida, belleza, educación y más. Abre la que quieras."],
   });
 
 export default function Page() {

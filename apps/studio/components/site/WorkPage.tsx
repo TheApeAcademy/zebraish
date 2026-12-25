@@ -1,6 +1,6 @@
 "use client";
 
-// Work: all 13 projects, big.
+// Work: all 14 projects, big.
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translateTree } from "@/lib/zebraish/i18n";
 import { SITES } from "@/lib/zebraish/live-projects";
@@ -56,7 +56,7 @@ export function WorkPage() {
           Work
         </h1>
         <p style={{ margin: "0", maxWidth: "24ch", fontSize: "21px", lineHeight: "1.45", fontWeight: "500" }}>
-          13 sites, all live. Built by the founder, some before Zebraish Studio had a name.
+          14 sites, all live. Built by the founder, some before Zebraish Studio had a name.
         </p>
       </section>
       <section
@@ -460,6 +460,35 @@ export function WorkPage() {
               <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>
                 Portfolio of a Barcelona fashion and lifestyle creator.
               </p>
+            </div>
+          </a>
+          <a className="card" data-in="1" href="https://noel-gift-umber.vercel.app" target="_blank" rel="noopener">
+            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#1c2a4a" }}>
+              <img src="/zb/site/noel.webp" alt="NOEL website" style={{ objectPosition: "50% 40%" }} />
+            </div>
+            <div style={{ background: "#f4f5f5" }}>
+              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
+                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
+                  <span className="roll">
+                    <b>NOEL</b>
+                    <b aria-hidden="true">NOEL</b>
+                  </span>
+                </span>
+                <span
+                  style={{
+                    fontSize: "16px",
+                    fontWeight: "700",
+                    padding: "7px 14px",
+                    borderRadius: "99px",
+                    background: "#1c2a4a",
+                    color: "#f4f5f5",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  Gift
+                </span>
+              </div>
+              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A Christmas gift you send as a link: a sleigh drops it, they pull the ribbon.</p>
             </div>
           </a>
         </div>
