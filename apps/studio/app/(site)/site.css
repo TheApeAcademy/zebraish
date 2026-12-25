@@ -60,3 +60,9 @@ body{margin:0}
 .z .fold>summary::-webkit-details-marker{display:none}
 .z .fold>summary svg{flex:none;transition:transform .3s cubic-bezier(.2,.8,.2,1)}.z .fold[open]>summary svg{transform:rotate(45deg)}
 .z button:disabled{cursor:default;opacity:.55}
+
+.town{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:clamp(14px,1.6vw,26px);background:#bfe3f7}
+.town video,.town iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;object-fit:cover}
+.townwait{position:absolute;inset:0;display:grid;place-items:center;background:#bfe3f7 url(/zb/assets/champ-town.webp) 50% 50%/cover;pointer-events:none}.townwait span{padding:14px 24px;border-radius:99px;background:#0a0a0b;color:#f4f5f5;font-size:17px;font-weight:800}
+.townplay{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:52px;height:52px;padding:0;border:0;border-radius:99px;background:#0a0a0b;color:#f4f5f5;cursor:pointer}
+@media (max-width:760px){.town{aspect-ratio:4/5}}

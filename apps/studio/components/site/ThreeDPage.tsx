@@ -6,6 +6,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translateTree } from "@/lib/zebraish/i18n";
 import { Footer, Header, useEffects } from "./frame";
 import { STRIPES } from "./stripes";
+import { TownSection } from "./TownSection";
 
 export function ThreeDPage() {
   const { lang } = useLanguage();
@@ -207,6 +208,7 @@ export function ThreeDPage() {
           </div>
         </div>
       </section>
+      <TownSection />
       <section style={{ background: "#f4f5f5", color: "#0a0a0b" }}>
         <div
           style={{
