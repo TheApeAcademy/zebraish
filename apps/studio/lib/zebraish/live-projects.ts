@@ -1,4 +1,4 @@
-// The 14 live projects on the homepage and Work page.
+// The 15 live projects on the homepage and Work page.
 // n name, c category, u address, d description, g width of the closed stripe, pos picture crop, bg/fg stage colours.
 export const SITES = [
   {
@@ -44,6 +44,17 @@ export const SITES = [
     pos: "50% 50%",
     bg: "#d9b23a",
     fg: "#0a0a0b",
+  },
+  {
+    img: "/zb/site/idake.webp",
+    n: "IDAKE",
+    c: "3D concept",
+    u: "https://zebraish-3d-headphones.vercel.app",
+    d: "Headphones you fly through, take apart and listen to.",
+    g: 1.4,
+    pos: "50% 50%",
+    bg: "#8f1409",
+    fg: "#f4f5f5",
   },
   {
     img: "/zb/site/hotchef.webp",
