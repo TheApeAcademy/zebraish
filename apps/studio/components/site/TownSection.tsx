@@ -17,6 +17,8 @@ export function TownSection() {
   const [live, setLive] = useState(true);
   const [near, setNear] = useState(false);
   const frame = useRef<HTMLDivElement>(null);
+  const section = useRef<HTMLElement>(null);
+  const slab = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
 
@@ -50,6 +52,21 @@ export function TownSection() {
     return () => io.disconnect();
   }, []);
 
+  // The glass itself (lib/fx/glass.js). Without WebGL a plain CSS pane stays.
+  useEffect(() => {
+    if (!near) return;
+    let end: (() => void) | undefined, gone = false;
+    import("@/lib/fx/glass.js")
+      .then((m) => {
+        if (!gone && section.current && slab.current && frame.current) end = m.mountGlass(section.current, slab.current, frame.current, "/zb/assets/champ-town.webp");
+      })
+      .catch(() => undefined);
+    return () => {
+      gone = true;
+      end?.();
+    };
+  }, [near]);
+
   useEffect(() => {
     if (!live) return;
     const hear = (e: MessageEvent) => {
@@ -81,10 +98,9 @@ export function TownSection() {
   const mat = { "--mb": PAPER, "--mf": INK } as CSSProperties;
 
   return translateTree(
-    <section className="glassy" aria-label="Champ Town" style={{ background: INK, color: PAPER }}>
-      <div style={{ ...wrap, paddingTop: "clamp(40px, 5vw, 80px)", paddingBottom: "clamp(40px, 5vw, 80px)" }}>
-        <div className="glass">
-          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px 48px" }}>
+    <section className="glassy" ref={section} aria-label="Champ Town" style={{ background: INK, color: PAPER }}>
+        <div className="glass" ref={slab}>
+          <div style={{ ...wrap, display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px 48px" }}>
             <h2 className="hd" style={{ margin: 0, fontSize: "clamp(46px, 7.2vw, 104px)", fontWeight: 900, fontStretch: "100%", lineHeight: 0.98, letterSpacing: "-.03em", wordSpacing: ".06em" }}>
               We built
               <br />
@@ -94,7 +110,7 @@ export function TownSection() {
               Champ Town is a 3D world where children read, play and learn. Take it for a spin, or watch the film.
             </p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px", alignItems: "center" }}>
+          <div style={{ ...wrap, display: "flex", flexWrap: "wrap", gap: "16px 18px", alignItems: "center" }}>
             <div role="group" aria-label="Film or live 3D" style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px" }}>
               <button className="mat" data-b3="1" type="button" aria-pressed={live} style={mat} onClick={() => show(true)}>
                 Spin it
@@ -142,7 +158,6 @@ export function TownSection() {
             )}
           </div>
         </div>
-      </div>
     </section>,
     lang,
   );
