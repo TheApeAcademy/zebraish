@@ -81,64 +81,66 @@ export function TownSection() {
   const mat = { "--mb": PAPER, "--mf": INK } as CSSProperties;
 
   return translateTree(
-    <section aria-label="Champ Town" style={{ background: "#2f4bff", color: PAPER }}>
-      <div style={{ ...wrap, paddingTop: "clamp(72px, 9vw, 130px)", paddingBottom: "clamp(72px, 9vw, 130px)", display: "flex", flexDirection: "column", gap: "clamp(28px, 4vw, 56px)" }}>
-        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px 48px" }}>
-          <h2 className="hd" style={{ margin: 0, fontSize: "clamp(46px, 7.2vw, 104px)", fontWeight: 900, fontStretch: "100%", lineHeight: 0.98, letterSpacing: "-.03em", wordSpacing: ".06em" }}>
-            We built
-            <br />
-            a whole town.
-          </h2>
-          <p style={{ margin: 0, maxWidth: "30ch", fontSize: "21px", lineHeight: 1.4, fontWeight: 600 }}>
-            Champ Town is a 3D world where children read, play and learn. Take it for a spin, or watch the film.
-          </p>
-        </div>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px", alignItems: "center" }}>
-          <div role="group" aria-label="Film or live 3D" style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px" }}>
-            <button className="mat" data-b3="1" type="button" aria-pressed={live} style={mat} onClick={() => show(true)}>
-              Spin it
-            </button>
-            <button className="mat" data-b3="1" type="button" aria-pressed={!live} style={mat} onClick={() => show(false)}>
-              Watch it
-            </button>
+    <section className="glassy" aria-label="Champ Town" style={{ background: INK, color: PAPER }}>
+      <div style={{ ...wrap, paddingTop: "clamp(40px, 5vw, 80px)", paddingBottom: "clamp(40px, 5vw, 80px)" }}>
+        <div className="glass">
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px 48px" }}>
+            <h2 className="hd" style={{ margin: 0, fontSize: "clamp(46px, 7.2vw, 104px)", fontWeight: 900, fontStretch: "100%", lineHeight: 0.98, letterSpacing: "-.03em", wordSpacing: ".06em" }}>
+              We built
+              <br />
+              a whole town.
+            </h2>
+            <p style={{ margin: 0, maxWidth: "30ch", fontSize: "21px", lineHeight: 1.4, fontWeight: 600 }}>
+              Champ Town is a 3D world where children read, play and learn. Take it for a spin, or watch the film.
+            </p>
           </div>
-          <a className="fl" href={`${TOWN}/tour`} target="_blank" rel="noopener" style={{ display: "inline-flex", alignItems: "center", minHeight: 52, color: PAPER, fontSize: 17, fontWeight: 800, textDecoration: "underline", textUnderlineOffset: 5 }}>
-            Walk around inside
-          </a>
-        </div>
-        <div className="town" ref={frame}>
-          {live ? (
-            <>
-              {near ? <iframe src={`${TOWN}/look`} title="Champ Town in live 3D. Drag to spin it." allow="fullscreen" /> : null}
-              {ready ? null : (
-                <div className="townwait" role="status">
-                  <span>Building the town</span>
-                </div>
-              )}
-            </>
-          ) : (
-            <>
-              <video
-                ref={film}
-                poster="/zb/assets/champ-town.webp"
-                muted
-                loop
-                playsInline
-                preload="none"
-                aria-label="A 15-second film of Champ Town: the streets, a house, Noah’s ark, the Red Sea and a campfire"
-                onPlay={() => setPlaying(true)}
-                onPause={() => setPlaying(false)}
-              >
-                <source src="/zb/assets/champ-town-small.mp4" type="video/mp4" media="(max-width: 760px)" />
-                <source src="/zb/assets/champ-town.mp4" type="video/mp4" />
-              </video>
-              <button className="townplay" type="button" onClick={toggle} aria-label={playing ? "Pause the film" : "Play the film"}>
-                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
-                  <path d={playing ? "M6 4h4v16H6zM14 4h4v16h-4z" : "M7 4l13 8-13 8z"} />
-                </svg>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px", alignItems: "center" }}>
+            <div role="group" aria-label="Film or live 3D" style={{ display: "flex", flexWrap: "wrap", gap: "16px 18px" }}>
+              <button className="mat" data-b3="1" type="button" aria-pressed={live} style={mat} onClick={() => show(true)}>
+                Spin it
               </button>
-            </>
-          )}
+              <button className="mat" data-b3="1" type="button" aria-pressed={!live} style={mat} onClick={() => show(false)}>
+                Watch it
+              </button>
+            </div>
+            <a className="fl" href={`${TOWN}/tour`} target="_blank" rel="noopener" style={{ display: "inline-flex", alignItems: "center", minHeight: 52, color: PAPER, fontSize: 17, fontWeight: 800, textDecoration: "underline", textUnderlineOffset: 5 }}>
+              Walk around inside
+            </a>
+          </div>
+          <div className="town" ref={frame}>
+            {live ? (
+              <>
+                {near ? <iframe src={`${TOWN}/look`} title="Champ Town in live 3D. Drag to spin it." allow="fullscreen" /> : null}
+                {ready ? null : (
+                  <div className="townwait" role="status">
+                    <span>Building the town</span>
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <video
+                  ref={film}
+                  poster="/zb/assets/champ-town.webp"
+                  muted
+                  loop
+                  playsInline
+                  preload="none"
+                  aria-label="A 15-second film of Champ Town: the streets, a house, Noah’s ark, the Red Sea and a campfire"
+                  onPlay={() => setPlaying(true)}
+                  onPause={() => setPlaying(false)}
+                >
+                  <source src="/zb/assets/champ-town-small.mp4" type="video/mp4" media="(max-width: 760px)" />
+                  <source src="/zb/assets/champ-town.mp4" type="video/mp4" />
+                </video>
+                <button className="townplay" type="button" onClick={toggle} aria-label={playing ? "Pause the film" : "Play the film"}>
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+                    <path d={playing ? "M6 4h4v16H6zM14 4h4v16h-4z" : "M7 4l13 8-13 8z"} />
+                  </svg>
+                </button>
+              </>
+            )}
+          </div>
         </div>
       </div>
     </section>,
