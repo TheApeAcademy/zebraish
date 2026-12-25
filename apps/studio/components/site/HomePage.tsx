@@ -226,7 +226,7 @@ export function HomePage() {
                 wordSpacing: ".06em",
               }}
             >
-              14 sites.
+              15 sites.
               <br />
               All live.
             </h2>

@@ -1,10 +1,13 @@
 "use client";
 
-// Work: all 14 projects, big.
+// Work: all 15 projects, big.
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translateTree } from "@/lib/zebraish/i18n";
 import { SITES } from "@/lib/zebraish/live-projects";
+import { Film } from "./BottleFilm";
 import { Footer, Header, useEffects } from "./frame";
+import { IDAKE } from "./IdakeSection";
+import { wrap } from "./ui";
 
 export function WorkPage() {
   const { lang } = useLanguage();
@@ -56,7 +59,7 @@ export function WorkPage() {
           Work
         </h1>
         <p style={{ margin: "0", maxWidth: "24ch", fontSize: "21px", lineHeight: "1.45", fontWeight: "500" }}>
-          14 sites, all live. Built by the founder, some before Zebraish Studio had a name.
+          15 sites, all live. Built by the founder, some before Zebraish Studio had a name.
         </p>
       </section>
       <section
@@ -65,6 +68,42 @@ export function WorkPage() {
         data-line="1.03,.01 .62,.05 .46,.13 .55,.24 .30,.33 .48,.45 .60,.55 .44,.66 .52,.78 .72,.88 .94,.955"
         style={{ position: "relative", overflow: "hidden" }}
       >
+        <div style={{ ...wrap, position: "relative", zIndex: 1, paddingBottom: "clamp(48px, 6vw, 96px)" }}>
+          <div className="card" data-in="1">
+            <Film
+              className="ifilm"
+              href={IDAKE}
+              poster="/zb/work/idake-film.webp"
+              label="A 17-second film of the Idake headphones: four colours, then they come apart and go back together"
+              small="/zb/work/idake-small.mp4"
+              large="/zb/work/idake.mp4"
+            />
+            <a href={IDAKE} target="_blank" rel="noopener" style={{ display: "block", color: "inherit", textDecoration: "none", background: "#f4f5f5" }}>
+              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
+                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
+                  <span className="roll">
+                    <b>IDAKE</b>
+                    <b aria-hidden="true">IDAKE</b>
+                  </span>
+                </span>
+                <span
+                  style={{
+                    fontSize: "16px",
+                    fontWeight: "700",
+                    padding: "7px 14px",
+                    borderRadius: "99px",
+                    background: "#8f1409",
+                    color: "#f4f5f5",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  3D concept
+                </span>
+              </div>
+              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "52ch" }}>Headphones you fly through, take apart and listen to. Our own idea, start to finish.</p>
+            </a>
+          </div>
+        </div>
         <div
           className="grid2"
           style={{
