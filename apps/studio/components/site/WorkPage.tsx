@@ -7,7 +7,6 @@ import { SITES } from "@/lib/zebraish/live-projects";
 import { Film } from "./BottleFilm";
 import { Footer, Header, useEffects } from "./frame";
 import { IDAKE } from "./IdakeSection";
-import { wrap } from "./ui";
 
 export function WorkPage() {
   const { lang } = useLanguage();
@@ -68,42 +67,6 @@ export function WorkPage() {
         data-line="1.03,.01 .62,.05 .46,.13 .55,.24 .30,.33 .48,.45 .60,.55 .44,.66 .52,.78 .72,.88 .94,.955"
         style={{ position: "relative", overflow: "hidden" }}
       >
-        <div style={{ ...wrap, position: "relative", zIndex: 1, paddingBottom: "clamp(48px, 6vw, 96px)" }}>
-          <div className="card" data-in="1">
-            <Film
-              className="ifilm"
-              href={IDAKE}
-              poster="/zb/work/idake-film.webp"
-              label="A 17-second film of the Idake headphones: four colours, then they come apart and go back together"
-              small="/zb/work/idake-small.mp4"
-              large="/zb/work/idake.mp4"
-            />
-            <a href={IDAKE} target="_blank" rel="noopener" style={{ display: "block", color: "inherit", textDecoration: "none", background: "#f4f5f5" }}>
-              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
-                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
-                  <span className="roll">
-                    <b>IDAKE</b>
-                    <b aria-hidden="true">IDAKE</b>
-                  </span>
-                </span>
-                <span
-                  style={{
-                    fontSize: "16px",
-                    fontWeight: "700",
-                    padding: "7px 14px",
-                    borderRadius: "99px",
-                    background: "#8f1409",
-                    color: "#f4f5f5",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  3D concept
-                </span>
-              </div>
-              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "52ch" }}>Headphones you fly through, take apart and listen to. Our own idea, start to finish.</p>
-            </a>
-          </div>
-        </div>
         <div
           className="grid2"
           style={{
@@ -118,6 +81,35 @@ export function WorkPage() {
             paddingBottom: "clamp(120px, 15vw, 220px)",
           }}
         >
+          <a className="card" data-in="1" href="/work/maliks-aroma">
+            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#d9b23a" }}>
+              <img src="/zb/site/malik.webp" alt="MALIK’S AROMA website" style={{ objectPosition: "50% 0" }} />
+            </div>
+            <div style={{ background: "#f4f5f5" }}>
+              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
+                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
+                  <span className="roll">
+                    <b>MALIK’S AROMA</b>
+                    <b aria-hidden="true">MALIK’S AROMA</b>
+                  </span>
+                </span>
+                <span
+                  style={{
+                    fontSize: "16px",
+                    fontWeight: "700",
+                    padding: "7px 14px",
+                    borderRadius: "99px",
+                    background: "#d9b23a",
+                    color: "#0a0a0b",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  Fragrance
+                </span>
+              </div>
+              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A London house of 44 oud oils, with a bottle you can pick up.</p>
+            </div>
+          </a>
           <a className="card" data-in="1" href="https://reverie-salon.vercel.app" target="_blank" rel="noopener">
             <div className="cpic" data-bend="1" style={{ aspectRatio: "1 / 1", background: "#d3a464" }}>
               <img src="/zb/site/reverie.webp" alt="REVERIE website" style={{ objectPosition: "0 0" }} />
@@ -178,16 +170,21 @@ export function WorkPage() {
               </p>
             </div>
           </a>
-          <a className="card" data-in="1" href="/work/maliks-aroma">
-            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#d9b23a" }}>
-              <img src="/zb/site/malik.webp" alt="MALIK’S AROMA website" style={{ objectPosition: "50% 0" }} />
-            </div>
-            <div style={{ background: "#f4f5f5" }}>
+          <div className="card" data-in="1">
+            <Film
+              className="ifilm"
+              href={IDAKE}
+              poster="/zb/work/idake-film.webp"
+              label="A 17-second film of the Idake headphones: four colours, then they come apart and go back together"
+              small="/zb/work/idake-small.mp4"
+              large="/zb/work/idake.mp4"
+            />
+            <a href={IDAKE} target="_blank" rel="noopener" style={{ display: "block", color: "inherit", textDecoration: "none", background: "#f4f5f5" }}>
               <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
                 <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
                   <span className="roll">
-                    <b>MALIK’S AROMA</b>
-                    <b aria-hidden="true">MALIK’S AROMA</b>
+                    <b>IDAKE</b>
+                    <b aria-hidden="true">IDAKE</b>
                   </span>
                 </span>
                 <span
@@ -196,17 +193,17 @@ export function WorkPage() {
                     fontWeight: "700",
                     padding: "7px 14px",
                     borderRadius: "99px",
-                    background: "#d9b23a",
-                    color: "#0a0a0b",
+                    background: "#8f1409",
+                    color: "#f4f5f5",
                     whiteSpace: "nowrap",
                   }}
                 >
-                  Fragrance
+                  3D concept
                 </span>
               </div>
-              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A London house of 44 oud oils, with a bottle you can pick up.</p>
-            </div>
-          </a>
+              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>Headphones you fly through, take apart and listen to. Our own idea, start to finish.</p>
+            </a>
+          </div>
           <a className="card" data-in="1" href="https://hot-chef.vercel.app" target="_blank" rel="noopener">
             <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#ff5a1f" }}>
               <img src="/zb/site/hotchef.webp" alt="HOT CHEF website" style={{ objectPosition: "50% 0" }} />
