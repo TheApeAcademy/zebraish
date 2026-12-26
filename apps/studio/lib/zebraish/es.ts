@@ -177,7 +177,6 @@ const PAGES: Record<string, string> = {
   "Watch it": "Míralo",
   "Spin it": "Gíralo",
   "Walk around inside": "Pasea por dentro",
-  "Building the town": "Construyendo el pueblo",
   "Film or live 3D": "Película o 3D en vivo",
   "Play the film": "Reproducir la película",
   "Pause the film": "Pausar la película",

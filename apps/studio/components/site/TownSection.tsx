@@ -1,7 +1,7 @@
 "use client";
 
 // Champ Town, the 3D world we built for CHAMPZZ: the town itself to spin, or a short film.
-// The live town shows first. It loads as the visitor gets near it, never with the page itself.
+// The live town shows first. It starts loading right after the page itself; until it stands, a still of the same view does.
 // If a device can't show it, or it takes too long, the film takes its place.
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
@@ -16,6 +16,7 @@ export function TownSection() {
   const paused = useRef(false);
   const [live, setLive] = useState(true);
   const [near, setNear] = useState(false);
+  const [seen, setSeen] = useState(false);
   const frame = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
@@ -36,19 +37,30 @@ export function TownSection() {
     return () => io.disconnect();
   }, [live]);
 
+  // Start building the town as soon as the page itself is up, so it is standing before anyone scrolls to it.
+  // On a data saver it waits until the visitor is close.
   useEffect(() => {
     const box = frame.current;
     if (!box) return;
-    const io = new IntersectionObserver(
-      ([e]) => {
-        if (!e.isIntersecting) return;
-        setNear(true);
-        io.disconnect();
-      },
-      { rootMargin: "500px 0px" },
-    );
-    io.observe(box);
-    return () => io.disconnect();
+    const thrifty = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    let timer = 0;
+    const start = () => {
+      timer = window.setTimeout(() => setNear(true), 300);
+    };
+    if (!thrifty) {
+      if (document.readyState === "complete") start();
+      else addEventListener("load", start, { once: true });
+    }
+    const close = new IntersectionObserver(([e]) => e.isIntersecting && setNear(true), { rootMargin: "900px 0px" });
+    const view = new IntersectionObserver(([e]) => setSeen(e.isIntersecting), { threshold: 0.2 });
+    close.observe(box);
+    view.observe(box);
+    return () => {
+      clearTimeout(timer);
+      removeEventListener("load", start);
+      close.disconnect();
+      view.disconnect();
+    };
   }, []);
 
   // The glass bends the live town at its edges (lib/fx/glass.js). Elsewhere a plain clear pane stays.
@@ -78,10 +90,10 @@ export function TownSection() {
   }, [live]);
 
   useEffect(() => {
-    if (!live || !near || ready) return;
+    if (!live || !near || !seen || ready) return;
     const late = setTimeout(() => setLive(false), 40_000);
     return () => clearTimeout(late);
-  }, [live, near, ready]);
+  }, [live, near, seen, ready]);
 
   const toggle = () => {
     const v = film.current;
@@ -102,11 +114,7 @@ export function TownSection() {
         {live ? (
           <>
             {near ? <iframe src={`${TOWN}/look`} title="Champ Town in live 3D. Drag to spin it." allow="fullscreen" /> : null}
-            {ready ? null : (
-              <div className="townwait" role="status">
-                <span>Building the town</span>
-              </div>
-            )}
+            <div className="townwait" data-gone={ready} />
           </>
         ) : (
           <>

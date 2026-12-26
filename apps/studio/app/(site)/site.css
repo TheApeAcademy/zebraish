@@ -63,7 +63,7 @@ body{margin:0}
 
 .town{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:clamp(14px,1.6vw,26px);background:#bfe3f7}
 .town video,.town iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;object-fit:cover}
-.townwait{position:absolute;inset:0;display:grid;place-items:center;background:#bfe3f7 url(/zb/assets/champ-town.webp) 50% 50%/cover;pointer-events:none}.townwait span{padding:14px 24px;border-radius:99px;background:#0a0a0b;color:#f4f5f5;font-size:17px;font-weight:800}
+.townwait{position:absolute;inset:0;background:#bfe3f7 url(/zb/assets/town-first.webp) 50% 50%/cover;pointer-events:none;transition:opacity .9s ease}.townwait[data-gone=true]{opacity:0}
 .townplay{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:52px;height:52px;padding:0;border:0;border-radius:99px;background:#0a0a0b;color:#f4f5f5;cursor:pointer}
 
 
@@ -93,3 +93,4 @@ body{margin:0}
 @media (max-width:760px){.townfull .town{height:max(94svh,600px)}.glass h2{white-space:normal}.glass{left:14px;right:14px;bottom:84px;display:block;padding:18px 20px 6px;border-radius:28px}.glass h2{font-size:min(26px,6.8vw)}.gkeys{margin-top:12px;gap:2px 14px}}@media (max-width:1270px){.glass p{display:none}}@media (min-width:761px) and (max-width:1020px){.glass{bottom:84px}}
 .glass h2,.glass p{text-wrap:balance}.townfull::after{content:"";position:absolute;z-index:1;inset:0 0 auto;height:150px;background:linear-gradient(rgba(10,10,11,.62),rgba(10,10,11,.28) 50%,transparent);pointer-events:none}
 .grid2 .roll{white-space:nowrap}@media (max-width:760px){.grid2 .card div:has(>span>.roll){flex-wrap:wrap;gap:8px 20px!important}}
+@media (max-width:760px){.townwait{background-image:url(/zb/assets/town-first-tall.webp)}}
