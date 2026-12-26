@@ -133,8 +133,10 @@ export function TownSection() {
         )}
       </div>
       <div className="glass" ref={card}>
-        <h2 className="hd">We built a whole town.</h2>
-        <p>Champ Town is a 3D world where children read, play and learn.</p>
+        <div>
+          <h2>We built a whole town.</h2>
+          <p>Champ Town is a 3D world where children read, play and learn.</p>
+        </div>
         <div className="gkeys">
           <div role="group" aria-label="Film or live 3D">
             <button className="mat" data-b3="1" type="button" aria-pressed={live} style={mat} onClick={() => show(true)}>
