@@ -39,7 +39,7 @@ export function ThreeDPage() {
         fontStretch: "100%",
       }}
     >
-      <Header dark />
+      <Header dark tuck />
       <section id="top" style={{ position: "relative", overflow: "hidden", paddingTop: "86px" }}>
         <div
           style={{
@@ -250,7 +250,8 @@ export function ThreeDPage() {
               <div data-lean="9" style={{ containerType: "inline-size" }}>
                 <div
                   aria-hidden="true"
-                  style={{ height: "80cqw", display: "flex", alignItems: "center", justifyContent: "center", perspective: "190cqw", overflow: "visible" }}
+                  className="pull"
+                  style={{ display: "flex", alignItems: "center", justifyContent: "center", perspective: "190cqw", overflow: "visible" }}
                 >
                   <div style={{ position: "relative", width: "100cqw", height: "58cqw", flex: "none", transformStyle: "preserve-3d", transform: stage }}>
                     <div

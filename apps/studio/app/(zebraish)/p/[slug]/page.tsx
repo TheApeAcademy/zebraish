@@ -26,7 +26,7 @@ const T = {
     done: "Ya lo hemos hecho",
     doneH: "Webs que hemos creado en vuestro sector.",
     live: "Ver la web en vivo ↗",
-    more: "Y 12 más en moda, educación, hostelería y tecnología en",
+    more: "Y 10 más en moda, hostelería y tecnología en",
     how: "Cómo trabajamos",
     howH: "De la idea a la web, sin complicaciones.",
     steps: [
@@ -63,7 +63,7 @@ const T = {
     done: "We've done this before",
     doneH: "Sites we've built in your space.",
     live: "See the live site ↗",
-    more: "Plus 12 more across fashion, education, hospitality and tech at",
+    more: "Plus 10 more across fashion, hospitality and tech at",
     how: "How we work",
     howH: "From idea to live site, without the hassle.",
     steps: [

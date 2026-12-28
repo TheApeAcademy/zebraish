@@ -1,4 +1,4 @@
-// The 15 live projects on the homepage and Work page.
+// The 13 live projects on the homepage and Work page.
 // n name, c category, u address, d description, g width of the closed stripe, pos picture crop, bg/fg stage colours.
 export const SITES = [
   {
@@ -123,17 +123,6 @@ export const SITES = [
     fg: "#0a0a0b",
   },
   {
-    img: "/zb/site/ape.webp",
-    n: "APE ACADEMY",
-    c: "Education",
-    u: "https://deploy-1-p1ke.vercel.app",
-    d: "An education platform with a strong identity.",
-    g: 1.9,
-    pos: "50% 50%",
-    bg: "#12803f",
-    fg: "#f4f5f5",
-  },
-  {
     img: "/zb/site/pm.webp",
     n: "PM PORTFOLIO",
     c: "Tech",
@@ -143,17 +132,6 @@ export const SITES = [
     pos: "12% 0",
     bg: "#58c7ff",
     fg: "#0a0a0b",
-  },
-  {
-    img: "/zb/site/mfm.webp",
-    n: "MFM",
-    c: "Children’s ministry",
-    u: "https://cct-rho.vercel.app",
-    d: "A bright home for the MFM children’s ministry.",
-    g: 1.1,
-    pos: "50% 0",
-    bg: "#8a2be2",
-    fg: "#f4f5f5",
   },
   {
     img: "/zb/site/noel.webp",

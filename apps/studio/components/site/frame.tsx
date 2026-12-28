@@ -30,13 +30,36 @@ export function useEffects(options: Record<string, unknown> = {}) {
   return root;
 }
 
-export function Header({ home = false, dark = false }: { home?: boolean; dark?: boolean }) {
+// With `tuck`, the bar slides away as you scroll down and comes back on its own ground when you scroll up,
+// so it never runs through the big words and pictures.
+export function Header({ home = false, dark = false, tuck = false }: { home?: boolean; dark?: boolean; tuck?: boolean }) {
   const { lang } = useLanguage();
   const es = lang === "es";
   const [menu, setMenu] = useState(false);
   const toggle = () => setMenu((m) => !m);
+  const bar = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!tuck) return;
+    let last = scrollY;
+    const move = () => {
+      const b = bar.current, y = Math.max(0, scrollY);
+      if (!b || (Math.abs(y - last) < 6 && y > 40)) return;
+      b.classList.toggle("ground", y > 40);
+      b.classList.toggle("away", y > 160 && y > last && !b.querySelector("nav.navm") && !b.querySelector(":focus-visible"));
+      last = y;
+    };
+    const back = () => bar.current?.classList.remove("away"); // reached with the keyboard
+    const b = bar.current;
+    move();
+    addEventListener("scroll", move, { passive: true });
+    b?.addEventListener("focusin", back);
+    return () => {
+      removeEventListener("scroll", move);
+      b?.removeEventListener("focusin", back);
+    };
+  }, [tuck]);
   return translateTree(
-    <div className="hd0" style={{ color: dark ? "#f4f5f5" : "#0a0a0b" }}>
+    <div ref={bar} className={tuck ? "hd0 tuck" : "hd0"} style={{ color: dark ? "#f4f5f5" : "#0a0a0b" }}>
       <header
         style={{
           boxSizing: "border-box",

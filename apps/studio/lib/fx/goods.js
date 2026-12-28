@@ -56,8 +56,8 @@ function bendy(m, U) { m.onBeforeCompile = (s) => { s.uniforms.bend = U; s.verte
 
 /* where each one floats: [across, down, size, tilt, depth], as shares of the stage. Wide stages first, then phones */
 const SPOT = {
-  oud: [[.155, .56, .66, -9, .9], [.27, .33, .66, -8, .9]], can: [[.345, .31, .46, 15, .5], [.77, .47, .50, 14, .5]], watch: [[.60, .40, .66, -8, 1], [.71, .235, .62, 8, 1]],
-  tall: [[.785, .27, .50, 11, .35], [.24, .86, .54, -8, .35]], sneaker: [[.455, .765, .74, 0, 1.2], [.46, .645, .92, 0, 1.2]], small: [[.90, .67, .56, 9, .8], [.76, .845, .52, 9, .7]],
+  oud: [[.155, .56, .66, -9, .9], [.25, .385, .62, -8, .9]], can: [[.345, .31, .46, 15, .5], [.79, .535, .48, 14, .5]], watch: [[.60, .40, .66, -8, 1], [.70, .335, .58, 8, 1]],
+  tall: [[.785, .27, .50, 11, .35], [.24, .875, .52, -8, .35]], sneaker: [[.455, .765, .74, 0, 1.2], [.46, .685, .90, 0, 1.2]], small: [[.90, .67, .56, 9, .8], [.76, .865, .50, 9, .7]],
 };
 const BLEED = 1.5; // each picture is drawn wider than its box, so nothing is cut when it is turned or comes apart
 const out3 = (v) => 1 - (1 - v) ** 3, back = (v) => 1 + 2.4 * (v - 1) ** 3 + 1.4 * (v - 1) ** 2, bounce = (v) => { const n = 7.5625, d = 2.75; return v < 1 / d ? n * v * v : v < 2 / d ? n * (v -= 1.5 / d) * v + .75 : v < 2.5 / d ? n * (v -= 2.25 / d) * v + .9375 : n * (v -= 2.625 / d) * v + .984375; };
@@ -153,10 +153,10 @@ export function mountGoods(stage, { ready, failed, says, picked }) {
     }
   }
   function frame(now) {
-    if (dead) return; raf = requestAnimationFrame(frame); const dt = clamp((now - last) / 1000, .001, .05); last = now; if (!view) return; t += dt; if (came) came += dt; px = damp(px, mx, 3, dt); py = damp(py, my, 3, dt);
+    if (dead) return; raf = requestAnimationFrame(frame); const dt = clamp((now - last) / 1000, .001, .05), real = clamp((now - last) / 1000, .001, .3); last = now; if (!view) return; t += dt; if (came) came += real; /* they arrive in the same time on a slow phone */ px = damp(px, mx, 3, dt); py = damp(py, my, 3, dt);
     const drift = calm ? 0 : clamp((stage.getBoundingClientRect().top + H / 2 - innerHeight / 2) / innerHeight, -1, 1);
     for (const i of I) {
-      const [x, y, k, tilt, deep] = (SPOT[i.id] || SPOT.can)[phone ? 1 : 0], front = i.id === cur, b = G[i.id]; if (came > .25 + i.n * .22) i.in = Math.min(1, i.in + dt / (i.id === 'can' ? 1.25 : 1.05)); const e = i.in < 1 ? (ENTER[i.id] || ENTER.oud)(i.in) : [0, 0, 1, 0, 1];
+      const [x, y, k, tilt, deep] = (SPOT[i.id] || SPOT.can)[phone ? 1 : 0], front = i.id === cur, b = G[i.id]; if (came > .25 + i.n * .22) i.in = Math.min(1, i.in + real / (i.id === 'can' ? 1.25 : 1.05)); const e = i.in < 1 ? (ENTER[i.id] || ENTER.oud)(i.in) : [0, 0, 1, 0, 1];
       let X = x * W, Y = y * H, K = k, T = tilt, O = 1; if (front) { [X, Y] = spot; K = 1; T = 0; } else { if (cur) { X += (X - spot[0]) * (phone ? .22 : .5); Y += (Y - spot[1]) * .16; K *= .8; O = phone ? .14 : x > .55 ? .1 : .26; } if (!calm) { X += px * deep * W * -.018; Y += py * deep * H * -.022 + drift * deep * H * .10; if (i.over) K *= 1.06; } }
       const v = 5.2; if (!i.set || calm) Object.assign(i, { x: X, y: Y, k: K, r: T, o: O, set: true }); else { i.x = damp(i.x, X, v, dt); i.y = damp(i.y, Y, v, dt); i.k = damp(i.k, K, v, dt); i.r = damp(i.r, T, v, dt); i.o = damp(i.o, O, v, dt); }
       const sway = calm || front || i.id === 'sneaker' ? 0 : 1, bob = sway * Math.sin(t * .8 + i.n * 1.7) * S * .022, rock = sway * Math.sin(t * .55 + i.n * 2.3) * (b ? 1.5 : 4);

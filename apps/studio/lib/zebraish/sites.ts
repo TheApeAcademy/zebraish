@@ -50,10 +50,6 @@ export const SITES: Site[] = [
     blurb: "A ready-to-wear label with a quiet, editorial storefront." },
   { name: "CHRTT.PRIETO", tagline: "Fashion & Lifestyle Creator", category: "Creator", host: "christain-ten.vercel.app", shot: "/zb/assets/sites/chrtt-prieto.webp", video: "/zb/assets/sites/chrtt-prieto.mp4", poster: "/zb/assets/sites/chrtt-prieto-poster.webp", cta: "Collab", accent: "#c9a27e", device: "android",
     blurb: "Creator portfolio for a Barcelona-based fashion and lifestyle creator. Stats-forward, TikTok-native, with a brand collab flow." },
-  { name: "APE ACADEMY", tagline: "Academic Excellence", category: "Education", host: "deploy-1-p1ke.vercel.app", shot: "/zb/assets/sites/ape-academy.webp", cta: "Enrol", accent: "#1f7a4d", device: "ultrawide",
-    blurb: "Bold educational platform with a strong identity, structured content and a no-nonsense conversion flow." },
   { name: "PM PORTFOLIO", tagline: "Product & Frontend Builder", category: "Tech", host: "pm-portfolio-steel-rho.vercel.app", shot: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&h=875&fit=crop&auto=format&q=75", video: "/zb/assets/sites/pm-portfolio.mp4", poster: "/zb/assets/sites/pm-portfolio-poster.webp", cta: "View", accent: "#3d7ef0", device: "browser",
     blurb: "The portfolio of a product and frontend builder." },
-  { name: "MFM", tagline: "Mountain of Fire and Miracles", category: "Children’s Ministry", host: "cct-rho.vercel.app", shot: "/zb/assets/sites/mfm.webp", video: "/zb/assets/sites/mfm.mp4", poster: "/zb/assets/sites/mfm-poster.webp", cta: "View", accent: "#7b2d8e", device: "ipadMini", fit: "contain", screenBg: "#ffffff",
-    blurb: "Website for the MFM children’s ministry." },
 ];

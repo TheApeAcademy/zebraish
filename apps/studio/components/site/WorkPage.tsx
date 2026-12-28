@@ -1,6 +1,6 @@
 "use client";
 
-// Work: all 15 projects, big.
+// Work: all 13 projects, big.
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translateTree } from "@/lib/zebraish/i18n";
 import { SITES } from "@/lib/zebraish/live-projects";
@@ -58,7 +58,7 @@ export function WorkPage() {
           Work
         </h1>
         <p style={{ margin: "0", maxWidth: "24ch", fontSize: "21px", lineHeight: "1.45", fontWeight: "500" }}>
-          15 sites, all live. Built by the founder, some before Zebraish Studio had a name.
+          13 sites, all live. Built by the founder, some before Zebraish Studio had a name.
         </p>
       </section>
       <section
@@ -378,64 +378,6 @@ export function WorkPage() {
                 </span>
               </div>
               <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A smart map of urban art.</p>
-            </div>
-          </a>
-          <a className="card" data-in="1" href="https://cct-rho.vercel.app" target="_blank" rel="noopener">
-            <div className="cpic" data-bend="1" style={{ aspectRatio: "4 / 3", background: "#8a2be2" }}>
-              <img src="/zb/site/mfm.webp" alt="MFM website" style={{ objectPosition: "50% 0" }} />
-            </div>
-            <div style={{ background: "#f4f5f5" }}>
-              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
-                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
-                  <span className="roll">
-                    <b>MFM</b>
-                    <b aria-hidden="true">MFM</b>
-                  </span>
-                </span>
-                <span
-                  style={{
-                    fontSize: "16px",
-                    fontWeight: "700",
-                    padding: "7px 14px",
-                    borderRadius: "99px",
-                    background: "#8a2be2",
-                    color: "#f4f5f5",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  Children’s ministry
-                </span>
-              </div>
-              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>A bright home for the MFM children’s ministry.</p>
-            </div>
-          </a>
-          <a className="card" data-in="1" href="https://deploy-1-p1ke.vercel.app" target="_blank" rel="noopener">
-            <div className="cpic" data-bend="1" style={{ aspectRatio: "1 / 1", background: "#12803f" }}>
-              <img src="/zb/site/ape.webp" alt="APE ACADEMY website" style={{ objectPosition: "50% 50%" }} />
-            </div>
-            <div style={{ background: "#f4f5f5" }}>
-              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "20px", paddingTop: "20px" }}>
-                <span style={{ fontSize: "clamp(30px, 3.400vw, 52px)", fontWeight: "900", fontStretch: "112%", letterSpacing: "-.03em", wordSpacing: ".06em" }}>
-                  <span className="roll">
-                    <b>APE ACADEMY</b>
-                    <b aria-hidden="true">APE ACADEMY</b>
-                  </span>
-                </span>
-                <span
-                  style={{
-                    fontSize: "16px",
-                    fontWeight: "700",
-                    padding: "7px 14px",
-                    borderRadius: "99px",
-                    background: "#12803f",
-                    color: "#f4f5f5",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  Education
-                </span>
-              </div>
-              <p style={{ margin: "8px 0 0", fontSize: "18px", lineHeight: "1.5", maxWidth: "42ch" }}>An education platform with a strong identity.</p>
             </div>
           </a>
           <a className="card" data-in="1" href="https://pm-portfolio-steel-rho.vercel.app" target="_blank" rel="noopener">
