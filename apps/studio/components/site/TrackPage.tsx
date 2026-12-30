@@ -282,7 +282,7 @@ export function TrackPage({ token: linked }: { token?: string }) {
 
   return translateTree(
     <div ref={root} className="z" style={{ ...page, background: PAPER, color: INK }}>
-      <Header />
+      <Header tuck />
       <section className="hero trk" data-s="lit" style={{ position: "relative", overflow: "hidden", background: "linear-gradient(#ccc6ba, #cdc7bd 55%, #fffaf2)" }}>
         <div className="stage" role="img" aria-label="The Zebraish zebra, built as far as the project is">
           <video ref={film} src="/zb/site/track.mp4" muted playsInline preload="auto" aria-hidden="true" />

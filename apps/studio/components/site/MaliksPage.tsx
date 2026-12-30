@@ -27,7 +27,7 @@ export function MaliksPage() {
   const root = useEffects();
   return translateTree(
     <div className="z" ref={root} style={{ ...page, background: INK, color: PAPER }}>
-      <Header dark />
+      <Header dark tuck />
       <section style={{ ...wrap, paddingTop: "clamp(140px, 14vw, 210px)", paddingBottom: "clamp(40px, 5vw, 72px)", display: "flex", flexDirection: "column", gap: "clamp(28px, 3.4vw, 48px)" }}>
         <h1 style={{ ...h1, fontSize: "clamp(56px, 13.4vw, 200px)", fontStretch: "112%", lineHeight: 0.86, letterSpacing: "-.045em" }}>
           MALIK’S

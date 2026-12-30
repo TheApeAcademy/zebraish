@@ -45,7 +45,7 @@ export function HomePage() {
         fontStretch: "100%",
       }}
     >
-      <Header home />
+      <Header home tuck />
       <div className="duo">
         <section
           id="top"

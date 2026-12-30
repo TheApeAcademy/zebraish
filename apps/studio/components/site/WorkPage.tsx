@@ -26,7 +26,7 @@ export function WorkPage() {
         fontStretch: "100%",
       }}
     >
-      <Header />
+      <Header tuck />
       <section
         style={{
           boxSizing: "border-box",
