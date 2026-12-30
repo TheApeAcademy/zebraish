@@ -232,7 +232,7 @@ export function HomePage() {
               All live.
             </h2>
             <p style={{ margin: "0", maxWidth: "36ch", fontSize: "18px", lineHeight: "1.5", color: "inherit" }}>
-              Pick a stripe, then click it to go inside. Built by the founder, some before Zebraish Studio had a name.
+              Pick a stripe, then click it to go inside. Built by Joshua Bankole, the founder, some before Zebraish Studio had a name.
             </p>
           </div>
           <div className="sx" style={{ overflowX: "auto", padding: "4px 0" }}>

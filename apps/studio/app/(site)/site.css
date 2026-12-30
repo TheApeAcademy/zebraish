@@ -97,9 +97,8 @@ body{margin:0}
 .glass h2,.glass p{text-wrap:balance}.townfull::after{content:"";position:absolute;z-index:1;inset:0 0 auto;height:150px;background:linear-gradient(rgba(10,10,11,.62),rgba(10,10,11,.28) 50%,transparent);pointer-events:none}
 .grid2 .roll{white-space:nowrap}@media (max-width:760px){.grid2 .card div:has(>span>.roll){flex-wrap:wrap;gap:8px 20px!important}}
 @media (max-width:760px){.townwait{background-image:url(/zb/assets/town-night-tall.webp)}}
-/* The founder: portrait with zebra bars that open, facts, buttons */
+/* The founder: portrait with zebra bars that open, and links */
 .fgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:center}
-.fgrid:not(.fband){align-items:start}
 .fband{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
 .fport{position:relative;width:100%;max-width:520px;aspect-ratio:3/4;overflow:hidden;background:#d9dbdc}
 .fport img{display:block;width:100%;height:100%;object-fit:cover}
@@ -107,9 +106,6 @@ body{margin:0}
 .fport i{flex:1;margin-bottom:-1px;background:#0a0a0b;transform:scaleY(0);transform-origin:50% 0;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 .fport[data-shut=true] i{transform:none;transition:none}
 .fband .fport i{background:#f4f5f5}
-.ffacts{margin:0;display:block;max-width:640px;border-bottom:2px solid #0a0a0b}
-.ffacts>div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:2px solid #0a0a0b;font-size:17px;line-height:1.4}
-.ffacts dt{font-weight:800}.ffacts dd{margin:0}
 .fcta{display:inline-flex;align-items:center;justify-content:center;min-height:60px;box-sizing:border-box;padding:0 34px;border-radius:999px;font-size:18px;font-weight:700;text-decoration:none;white-space:nowrap}
 .flink{display:inline-flex;align-items:center;min-height:48px;color:inherit;font-size:18px;font-weight:700;text-decoration:none}
-@media (max-width:760px){.fgrid,.fband{grid-template-columns:minmax(0,1fr)}.fport{max-width:none;aspect-ratio:4/5}.fport img{object-position:50% 20%}.ffacts>div{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.fgrid,.fband{grid-template-columns:minmax(0,1fr)}.fport{max-width:none;aspect-ratio:4/5}.fport img{object-position:50% 20%}}

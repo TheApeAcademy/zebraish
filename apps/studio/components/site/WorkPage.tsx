@@ -58,7 +58,7 @@ export function WorkPage() {
           Work
         </h1>
         <p style={{ margin: "0", maxWidth: "24ch", fontSize: "21px", lineHeight: "1.45", fontWeight: "500" }}>
-          13 sites, all live. Built by the founder, some before Zebraish Studio had a name.
+          13 sites, all live. Built by Joshua Bankole, the founder, some before Zebraish Studio had a name.
         </p>
       </section>
       <section

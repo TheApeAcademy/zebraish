@@ -2,6 +2,7 @@
 
 // Joshua Bankole: the full section on About, and the short band on Home.
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { CONTACT, mailtoUrl, whatsappUrl } from "@zebraish/lib/contact";
 
 const PHOTO = "/zb/site/joshua-bankole.webp";
 const PAD: CSSProperties = {
@@ -44,13 +45,6 @@ function Portrait({ alt }: { alt: string }) {
   );
 }
 
-const FACTS: [string, string][] = [
-  ["Founded", "Zebraish Studio, June 2025"],
-  ["Studied", "BSc Cyber Security, Precious Cornerstone University"],
-  ["Builds with", "Next.js, Three.js and Blender"],
-  ["Own products", "Champzz and This or That"],
-];
-
 /** About: who runs the studio. A plain function, so translateTree() can walk the text. */
 export function founderSection() {
   return (
@@ -66,29 +60,15 @@ export function founderSection() {
             </h2>
             <p style={{ margin: "0", fontSize: "21px", fontWeight: "700" }}>Founder, Zebraish Studio</p>
           </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "18px", maxWidth: "56ch", fontSize: "19px", lineHeight: "1.55" }}>
-            <p style={{ margin: "0" }}>When you write to Zebraish, you’re writing to me. I design your site, build it and hand it over myself.</p>
-            <p style={{ margin: "0" }}>
-              I studied cyber security, and I kept noticing how many apps and websites made simple things hard. So I started building my own. That became Zebraish.
-            </p>
-            <p style={{ margin: "0" }}>
-              Since then I’ve made sites for perfume, food, beauty and fashion, 3D worlds you can walk around, and products of my own. The security training never left: before a site reaches you, I’ve already tried to break it.
-            </p>
-          </div>
-          <dl className="ffacts">
-            {FACTS.map(([k, v]) => (
-              <div key={k}>
-                <dt>{k}</dt>
-                <dd>{v}</dd>
-              </div>
-            ))}
-          </dl>
+          <p style={{ margin: "0", maxWidth: "40ch", fontSize: "clamp(20px, 1.8vw, 25px)", lineHeight: "1.5" }}>
+            I started Zebraish because most websites look the same. I build ones you can pick up, turn round and play with. I design, build and test every project myself, so you talk to the person making it from the first message to launch.
+          </p>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "12px 28px" }}>
-            <a className="cta fcta" href="/start" style={{ background: "#0a0a0b", color: "#f4f5f5" }}>
-              Work with me
+            <a className="cta fcta" href={whatsappUrl()} style={{ background: "#0a0a0b", color: "#f4f5f5" }}>
+              WhatsApp
             </a>
-            <a className="fl flink" href="/work">
-              See what I’ve built
+            <a className="fl flink" href={mailtoUrl}>
+              {CONTACT.email}
             </a>
           </div>
         </div>
@@ -108,7 +88,7 @@ export function founderBand() {
             You talk to the person who builds it.
           </h2>
           <p style={{ margin: "0", maxWidth: "46ch", fontSize: "19px", lineHeight: "1.55", color: "#d5d7d8" }}>
-            I’m Joshua. I design your site, build it and hand it over myself, so nothing gets lost on the way.
+            I started Zebraish because most websites look the same. I build ones you can pick up, turn round and play with.
           </p>
           <p style={{ margin: "0", fontSize: "19px", lineHeight: "1.4" }}>
             <strong style={{ display: "block", fontSize: "23px", fontWeight: "900" }}>Joshua Bankole</strong>
