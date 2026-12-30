@@ -6,6 +6,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { tr, translateTree } from "@/lib/zebraish/i18n";
 import SCENES from "@/lib/fx/scenes.json";
 import { SITES } from "@/lib/zebraish/live-projects";
+import { founderBand } from "./Founder";
 import { Footer, Header, useEffects } from "./frame";
 import { STRIPES } from "./stripes";
 
@@ -639,6 +640,7 @@ export function HomePage() {
           </div>
         </div>
       </section>
+      {founderBand()}
       <section id="journey" data-explode="1" aria-label="Every piece made for you" style={{ position: "relative", background: "#ff5a1f", color: "#0a0a0b" }}>
         <div className="jst" style={{ background: "#ff5a1f", fontSize: "clamp(20px, 2vw, 30px)" }}>
           <canvas className="jex" aria-hidden="true"></canvas>

@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { translateTree } from "@/lib/zebraish/i18n";
+import { founderSection } from "./Founder";
 import { Footer, Header, useEffects } from "./frame";
 
 export function AboutPage() {
@@ -27,9 +28,8 @@ export function AboutPage() {
         fontStretch: "100%",
       }}
     >
-      <Header />
+      <Header tuck />
       <section
-        id="founder"
         style={{
           boxSizing: "border-box",
           width: "100%",
@@ -50,8 +50,7 @@ export function AboutPage() {
             I turn ideas into real, hand‑built digital products.
           </h1>
           <p style={{ margin: "0", maxWidth: "44ch", fontSize: "19px", lineHeight: "1.5" }}>
-            <strong>The founder, Zebraish Studio.</strong>
-            {" No templates. No agency bloat. You work with me directly, and once it’s paid, the finished site and its code are yours."}
+            {"No templates. No agency bloat. You work with me directly, and once it’s paid, the finished site and its code are yours."}
           </p>
         </div>
         <canvas
@@ -61,6 +60,7 @@ export function AboutPage() {
           style={{ display: "block", flex: "1 1 440px", minWidth: "0", width: "100%", aspectRatio: "1 / 1.02", touchAction: "pan-y" }}
         ></canvas>
       </section>
+      {founderSection()}
       <div className="wipe" aria-hidden="true" style={{ background: "#f4f5f5" }}>
         <div style={{ background: "#0a0a0b" }}></div>
         <div style={{ background: "#0a0a0b" }}></div>
